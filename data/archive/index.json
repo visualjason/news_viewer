@@ -1,5 +1,12 @@
 [
   {
+    "issue_date": "2026-12-04",
+    "revision": 1,
+    "title": "开放视觉模型、Agent测量与落地评估：2026年12月4日日报",
+    "item_count": 11,
+    "path": "data/archive/2026-12-04-r1.json"
+  },
+  {
     "issue_date": "2026-11-24",
     "revision": 1,
     "title": "AI能力评测、轻量本地推理与Agent工程：2026年11月24日日报",
