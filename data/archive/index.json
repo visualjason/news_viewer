@@ -1,5 +1,12 @@
 [
   {
+    "issue_date": "2026-12-13",
+    "revision": 1,
+    "title": "旗舰模型、多模态科研与AI安全协同：2026年12月13日日报",
+    "item_count": 14,
+    "path": "data/archive/2026-12-13-r1.json"
+  },
+  {
     "issue_date": "2026-12-04",
     "revision": 1,
     "title": "开放视觉模型、Agent测量与落地评估：2026年12月4日日报",
@@ -217,3 +224,4 @@
     "path": "data/archive/2026-10-07-r1.json"
   }
 ]
+
