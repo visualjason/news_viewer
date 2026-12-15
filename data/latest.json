@@ -1,429 +1,398 @@
 {
   "schema_version": "1.0",
-  "issue_date": "2026-12-13",
+  "issue_date": "2026-12-15",
   "revision": 1,
-  "generated_at": "2026-12-13 22:51:00",
+  "generated_at": "2026-12-15 21:57:42",
   "window": {
-    "start": "2026-12-06 22:51:00",
-    "end": "2026-12-13 22:51:00",
+    "start": "2026-12-08 21:57:42",
+    "end": "2026-12-15 21:57:42",
     "timezone": "Asia/Shanghai",
     "lookback_days": 7
   },
   "briefing": {
-    "headline": "旗舰模型、多模态科研与AI安全协同：2026年12月13日日报",
-    "takeaway": "本周的显著变化有三条：旗舰模型将音视频理解带进工程工作流；研究团队开始把模型置于可审计的科学计算任务中；高能力模型的安全治理与Agent供应链边界也更加具体。厂商报告的基准和研究结果仍需独立复核。",
+    "headline": "桌面端计算机使用、可编程推理与安全评测：2026年12月15日日报",
+    "takeaway": "本窗口的可执行信号集中在三处：桌面代理开始处理连续交互，研究团队把自然语言任务转成可检查程序，安全评测更重视任务轨迹和实际环境。CVPR专题显示在线反馈可减少后续视频分割纠错，但证据仍受数据集、实验条件和小规模用户研究限制。",
     "actions": [
-      "对GPT-6.3 Astra一类模型，用本地真实工程任务复测质量、吞吐、成本与失败率，别只照搬供应商榜单。",
-      "把Agent工具和MCP依赖纳入更新清单：升级本周修复的MCP Fetch，并明确Git工作目录是可信边界。",
-      "建立模型风险与资源计量记录，标注评测权限、任务样本、时间范围、地区以及直接/间接能耗口径。"
+      "在隔离桌面和真实录音上测试代理与转写，测成功率、误操作、延迟、成本和隐私留存。",
+      "固定模型、token预算和测试集，对照程序化推理、多智能体通信策略及错误恢复。",
+      "评测安全风险时保留任务轨迹、工具权限和API拦截记录，区分作者自报与独立复核。"
     ]
   },
-  "selection_notes": "采集窗口按北京时间2026-12-06 22:51至2026-12-13 22:51滚动7天；按发布日期与既有归档URL/事件标识去重。选入11条资讯，覆盖模型、研究、开源数据、Agent/MCP实践与安全；厂商自报结果标出证据边界。CVPR论文专题及GitHub雷达为独立栏目，不计入7天资讯条数。",
+  "selection_notes": "按北京时间2026-12-08 21:57:42至2026-12-15 21:57:42滚动7天，按归档URL/事件标识去重。选入9条新资讯；CVPR论文和GitHub观察另列，不计入新闻条数。厂商和论文团队自报结果标出证据边界。",
   "source_coverage": [
     {
       "id": "arxiv-ai",
       "status": "checked-no-new",
-      "note": "检查cs.AI、cs.CV、cs.LG近期列表；未把预印本当作正式录用新闻。视觉专题单独从CVF核对CVPR 2026正式收录并读取全文。"
+      "note": "检查cs.AI、cs.CV、cs.LG近期列表；未找到相较正式来源具有足够增量且未重复的独立新闻。CVPR专题从CVF正式论文集核对并阅读全文。"
     },
     {
       "id": "huggingface-blog",
       "status": "checked",
-      "note": "读取并选入Ai2与Google Cloud的Olmo训练协作、NVIDIA训练数据开放说明和Hugging Face的S3到Bucket流式迁移工具；区分发布事实与作者自述性能。"
+      "note": "选入IBM ProgInf、多智能体通信、QVAC转写模型及WeatherNext2教程；数字为作者/发布方披露，底层WeatherNext2支持早于本窗口。"
     },
     {
       "id": "independent-evaluations",
       "status": "checked-partial",
-      "note": "检查METR、Artificial Analysis、NIST等渠道集合；本窗口内METR最新可见长文为11月20日，未重复为新新闻。OpenAI/Anthropic风险判断标为公司自评，并非独立验证。"
+      "note": "检查METR、Artificial Analysis、NIST等独立评测渠道集合；选入欧盟AI Office操纵风险评估及公开轨迹。渠道是集合，并非单一网站。"
     },
     {
       "id": "langchain",
-      "status": "checked",
-      "note": "核实LangGraph 1.3.0–1.3.3发布记录；挑选TranscriptChannel持久化/恢复能力作为有实质工程变化的条目。"
+      "status": "checked-no-new",
+      "note": "复查官方发布和博客；前期归档的LangGraph 1.3.x变更不重复，本窗口未发现未报道且达到门槛的新进展。"
     },
     {
       "id": "llamaindex",
       "status": "checked-no-new",
-      "note": "检查官方博客及GitHub发布页；未找到本窗口内达到入选门槛且未重复的公告。"
+      "note": "复查官方博客与发布渠道，未发现本窗口内未重复且可核验的显著进展。"
     },
     {
       "id": "modelcontextprotocol",
-      "status": "checked",
-      "note": "核实官方参考服务器v2.8.0发布记录及MCP Fetch、Filesystem修复范围；仅覆盖该服务器仓库，不据此推断整个协议规范更新。"
+      "status": "checked-no-new",
+      "note": "复查MCP更新与参考服务器；前期版本不重复，本窗口未见达到门槛的新规范事件。"
     },
     {
       "id": "openai-news",
       "status": "checked",
-      "note": "读取GPT-6.3 Astra、CryoAnalysisBench、能耗估算、漏洞响应与ChatGPT安全干预官方文章；所有模型能力与干预效果数字均说明是发布方披露。"
+      "note": "读取Skydive桌面计算机使用和Mazda/Astra案例原文；仿真和速度数字为OpenAI/合作方披露。"
     },
     {
       "id": "mcp-registry-practice",
-      "status": "checked-partial",
-      "note": "查看Registry动态发现入口；注册或列出不等于安全审核通过。本期未找到兼具近期更新、可复现步骤和已核验权限边界的新服务器。"
+      "status": "checked-no-new",
+      "note": "检查Registry公开目录和实践信息；未找到具有近期明确更新、可核验README/API及权限边界材料的新条目；列出不等于安全审核。"
     },
     {
       "id": "tinyfish-practice-discovery",
       "status": "checked-no-new",
-      "note": "检查官网与公开cookbook；未发现本窗口内同时具备可核验发布日期、可复现细节和明显工程增量的新实践；未调用付费服务。"
+      "note": "检查公开官网与cookbook，未发现本窗口内可核实且有工程增量的新实践；未调用付费服务。"
     }
   ],
   "coverage_gaps": [
-    "GitHub Radar返回候选523个，按查询预算实际读取48个仓库；搜索接口与详情接口本次未报错，但覆盖差异意味着本期不是GitHub全站排名。GitHub Trending页面未能直接读取，因此只作为候选发现辅助，不作为增长证据。",
-    "本次可用Star历史快照均不满足20–28小时相邻基线要求；两项新项目的stars_delta均为null。",
-    "GPT-6.3、CryoAnalysisBench、OpenAI资源使用统计、Anthropic风险评估和各厂商/团队基准为发布方或作者团队报告，未独立复现；本期专栏数字不能视作第三方评测结论。",
-    "来源页面提供的实时列表、模型可用范围和托管服务地区可能更新；入选依据为本次读取时页面的日期和内容。"
+    "GitHub Radar有536个候选，按预算查询48个仓库，并非全站趋势榜单。",
+    "前次有效Star快照超过20–28小时区间；两项项目stars_delta和增长率均为null。",
+    "性能数字来自厂商、作者团队或受委托评估，未独立复现；对应限制逐条注明。",
+    "视觉论文多数实验使用基准和模拟纠正，小规模人工研究不代表完整专业标注产线。"
   ],
   "items": [
     {
-      "item_id": "openai-gpt-6-3-astra-20261211",
+      "item_id": "openai-skydive-20261214",
       "type": "product",
-      "title": "GPT-6.3 Astra强化音视频理解，并提高API服务速度",
-      "published_at": "2026-12-11",
+      "title": "OpenAI展示Skydive：让桌面代理连续操作macOS应用",
+      "published_at": "2026-12-14",
       "published_at_precision": "day",
-      "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "summary": "OpenAI发布GPT-6.3 Astra，称其在编码、视觉设计和专业任务上提升；模型可直接处理声音与视频中的时间变化，并可对长视频片段选择性回看。OpenAI还称ChatGPT部分方案的可用量提高3倍、API标准与快速模式速度提高25%。",
-      "why_it_matters": "编辑判断：若直接音视频处理和长视频选择性采样在真实应用中稳定，应用可少走转写、抽帧和多模型拼接步骤；需在相同数据、延迟及预算条件下验证成本收益。",
-      "application": "以自有的视频质检、现场记录或工程巡检样本做盲测；单独记录事件召回、时间定位误差、音画同步、延迟、token/调用成本和隐私处理。",
-      "technical_analysis": "发布页列出Terminal-Bench 4.1、Vals等比较和作者自测；它还展示了依据球拍声音与视频运动估计网球轨迹的示例。此为发布方披露，不构成独立对照评测。",
-      "evidence_note": "已读取OpenAI 12月11日产品发布页正文及其基准表格。",
-      "caveats": "性能表和早期测试由OpenAI及其客户/测试者提供；系统版本、采样条件和计费情形可能不等同于你的线上任务。",
+      "canonical_url": "https://openai.com/index/meet-skydive/",
+      "summary": "OpenAI介绍Skydive桌面计算机使用能力，可通过文字或语音指令查看桌面并执行鼠标、点击、输入和导航，用户可打断操作。公告给出OSWorld表现和相对旧版速度数据，并说明删除、发送等动作会暂停确认。",
+      "why_it_matters": "编辑判断：桌面代理扩展到本地GUI，适用范围变大，也增加误操作、权限隔离和审计要求。",
+      "application": "先在隔离macOS测试账户评估；记录动作日志、成功率、误操作率、人工接管、耗时与数据留存。",
+      "technical_analysis": "OpenAI称其OSWorld任务准确率与GPT-6.1 Terra相近，平均任务时间约2分钟对比11分钟，并报告响应速度改善。",
+      "evidence_note": "已读官方产品说明、操作机制、可用范围和比较。",
+      "caveats": "指标为OpenAI披露，公开材料不足以独立复算。公告称不保存屏幕图像/视频/音频，但安全审查可能保留转录、摘要和动作日志。",
       "sources": [
         {
           "ref_id": "primary",
-          "title": "OpenAI：Introducing GPT-6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-        },
-        {
-          "ref_id": "system-card",
-          "title": "GPT-6.3 Astra System Card",
-          "url": "https://openai.com/news/"
+          "title": "OpenAI: Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive/"
         }
       ]
     },
     {
-      "item_id": "openai-cryoanalysisbench-20261210",
-      "type": "news",
-      "title": "CryoAnalysisBench把冷冻电镜AI研究推进到端到端工作流评测",
-      "published_at": "2026-12-10",
-      "published_at_precision": "day",
-      "canonical_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
-      "summary": "OpenAI与Ligo Biosciences发布100项任务的CryoAnalysisBench，覆盖密度图重建、原子模型构建、局部质量提升及端到端流程。OpenAI报告GPT-6.2 Astra能处理原始显微电影、编写部分分析代码，并在若干样本上接近专家结构结果。",
-      "why_it_matters": "编辑判断：这是把Agent评估从题目问答扩展到包含工具、长流程、中间结果判断和可量化结构的科学工作流案例；更有利于暴露真实瓶颈，也更容易复核。",
-      "application": "研究团队可借鉴任务分解、隔离容器、专家结构评分和中间产物留存；如迁移到本实验室数据，应先将AI输出作为候选分析供专家复核，而非替代实验结论。",
-      "technical_analysis": "OpenAI文章说明100项任务的类型分布、隔离容器及与专家结构比较，并报告三个标准样本的半图分辨率与存档结果相差不超过0.1Å。",
-      "evidence_note": "已读OpenAI 12月10日研究说明全文，包含基准构造、任务范围与主要结果。",
-      "caveats": "基准由OpenAI与合作方设计，结果来自作者对GPT-6.2 Astra的实验；任务样本和专家基准选择会影响结论，不能外推为已自动化真实药物发现。",
-      "sources": [
-        {
-          "ref_id": "primary",
-          "title": "OpenAI：Reconstructing molecular structures with AI",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
-        },
-        {
-          "ref_id": "preprint",
-          "title": "CryoAnalysisBench相关预印本入口",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
-        }
-      ]
-    },
-    {
-      "item_id": "openai-ai-energy-water-estimates-20261209",
-      "type": "news",
-      "title": "OpenAI公布查询级能耗估算：同时拆分用电、机房用水与电网用水",
+      "item_id": "openai-mazda-astra-design-20261209",
+      "type": "practice",
+      "title": "OpenAI展示Astra多智能体辅助汽车气动设计的仿真案例",
       "published_at": "2026-12-09",
       "published_at_precision": "day",
-      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "summary": "OpenAI依据2026年7月自有数据中心与真实请求记录，估算ChatGPT和Codex查询的电力、机房直接用水，以及美国电网发电间接用水与排放。报告区分中位数、均值和90分位，并披露样本覆盖限制。",
-      "why_it_matters": "编辑判断：把直接与间接资源消耗及重尾请求拆开，有助于避免用单一“每次查询”均值误导采购或可持续性评估。",
-      "application": "自建能耗核算时统一任务边界和电力地域因子，同时统计短问答、长推理、多模态、Agent工具调用的中位/均值/P90；保留模型、硬件、冷却和数据采集期元信息。",
-      "technical_analysis": "文章称研究覆盖略高于其推理容量四分之一，数据来自单月；报告的单次查询中位用电0.33Wh、均值2.9Wh。直接机房水与美国发电用水分别列示，不应混为同一口径。",
-      "evidence_note": "已读OpenAI官方说明；正文链接到其完整技术报告。",
-      "caveats": "数据仅代表该公司2026年7月样本，未涵盖训练、硬件制造、建设或完整社区影响；地域和冷却方式差异显著，且数据由运营商提供。",
+      "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "summary": "OpenAI与Mazda描述四组多智能体使用OpenFOAM探索2017 Mazda CX-5气动设计，并基于DrivAerML建立代理模型筛选候选。",
+      "why_it_matters": "编辑判断：代理协作与工程仿真结合，重点是将搜索结果回到物理仿真验证。",
+      "application": "固定仿真器、几何约束和评估脚本；保留代理模型域外检测，让最终候选通过高保真仿真和工程师复核。",
+      "technical_analysis": "文章举例称仿真阻力比基线低9.3%；代理模型误差从零样本5.7%随训练数据增加而降低，约4小时完成约1,200次设计试验。",
+      "evidence_note": "已读OpenAI合作案例全文。",
+      "caveats": "厂商与客户案例，指标来自仿真/代理模型，不代表风洞或道路验证；优化可能利用代理模型误差。",
       "sources": [
         {
           "ref_id": "primary",
-          "title": "OpenAI：How much water and electricity does AI use?",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+          "title": "OpenAI Mazda/Astra case",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
         }
       ]
     },
     {
-      "item_id": "anthropic-risk-assessment-update-20261210",
-      "type": "news",
-      "title": "Anthropic将自动化AI研发风险评为“不确定”，并称下一轮预训练延至1月",
-      "published_at": "2026-12-10",
+      "item_id": "ibm-proginf-20261214",
+      "type": "research",
+      "title": "IBM Research用ProgInf把自然语言任务编译成可检查程序",
+      "published_at": "2026-12-14",
       "published_at_precision": "day",
-      "canonical_url": "https://www.anthropic.com/news/risk-report-updates",
-      "summary": "Anthropic更新8月风险报告：将其内部自动化AI研发灾难风险由“低”改为“不确定”，认为模型失窃后果随能力增大而上升；错位风险仍评为低但称不确定性增加。公司表示将下一前沿模型预训练延至2027年1月，强化权重安全与对齐工作。",
-      "why_it_matters": "编辑判断：风险等级、能力提升与模型安全治理在同一更新里呈现，让外部读者看到公司自评如何随模型能力和安全证据改变；“不确定”不是风险已发生的证明。",
-      "application": "企业模型治理可保留逐次更新的风险假设、风险等级变更原因、证据与反证、权重访问控制和升级门槛；把公司声明与外部独立评估分栏跟踪。",
-      "technical_analysis": "Anthropic说明其自动化R&D风险尚未评为中或高，并指出没有完全自动化研发；同时披露14天能力研究等待期正在试验，不适用于本次评估所覆盖模型。",
-      "evidence_note": "已读取Anthropic 12月10日风险更新说明及Responsible Scaling Policy页面摘要。",
-      "caveats": "内容是公司内部模型风险自评，部分判断明确涉及主观判断；其模型、事件和防护信息未完全公开，不能视作独立第三方审计。",
+      "canonical_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "summary": "ProgInf将请求编译成含Python检查、模型判断、调用分解和局部修复的程序，再交由冻结Granite执行；生成器使用LoRA训练。",
+      "why_it_matters": "显式中间程序可能提升复杂指令遵循，也留下可检查和修复的过程记录。",
+      "application": "同模型、同数据、同token预算对照直接生成与程序化推理，保存程序、校验结果和修复轨迹。",
+      "technical_analysis": "作者在七项指令遵循基准报告相对直接推理提升：3B模型4.7分、8B模型5.3分；IF(7)局部修复另提升约1.7–2.3分，增加约175–188 tokens。",
+      "evidence_note": "已读IBM Research文章及结果表；预印本12月4日发布，早于窗口，入选的是本窗口新发布的解释/演示文章。",
+      "caveats": "为作者团队结果，暂无独立复现；适配器和工具包开放进度以原文为准。",
       "sources": [
         {
           "ref_id": "primary",
-          "title": "Anthropic：Updating the alignment and AI R&D risk assessments",
-          "url": "https://www.anthropic.com/news/risk-report-updates"
-        },
-        {
-          "ref_id": "policy",
-          "title": "Anthropic Responsible Scaling Policy更新",
-          "url": "https://www.anthropic.com/responsible-scaling-policy"
+          "title": "IBM Research: Programmatic Inference",
+          "url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
         }
       ]
     },
     {
-      "item_id": "openai-vulnerability-response-codex-20261208",
-      "type": "news",
-      "title": "OpenAI披露用Codex协助追踪NemesIIS漏洞影响面与临时缓解",
-      "published_at": "2026-12-08",
+      "item_id": "hf-swarms-20261211",
+      "type": "research",
+      "title": "多智能体通信实验显示共享事实优于无约束讨论",
+      "published_at": "2026-12-11",
       "published_at_precision": "day",
-      "canonical_url": "https://openai.com/index/vulnerability-response-with-ai/",
-      "summary": "OpenAI称其与Searchlight Cyber协作，使用Codex分析Exchange与SharePoint二进制并在自有控制环境验证NemesIIS漏洞影响差异；同时与Microsoft协调披露并测试临时防护。文章提醒用户按微软更新检查受影响.NET Framework版本。",
-      "why_it_matters": "编辑判断：安全研究的工程价值不止于发现漏洞，AI辅助跨版本与产品配置的影响确认、复现和缓解同样能缩短修补窗口。",
-      "application": "防守团队可以在隔离实验环境用代码助手整理版本差异、生成复现测试和补丁回归用例，但需由研究人员确认触发条件、影响范围与安全更新。",
-      "technical_analysis": "文章报告Exchange测试环境存在未认证远程代码执行，SharePoint复现需具备编辑站点内容权限；同时声明微软后续更新指出.NET Framework影响范围更广，应以MSRC当前公告为准。",
-      "evidence_note": "已读取OpenAI于12月8日的漏洞响应说明正文；本文不替代微软安全公告。",
-      "caveats": "漏洞分析过程和测试环境由参与方披露，完整利用细节及受影响版本应以微软公告为准；未经授权不得进行测试。",
+      "canonical_url": "https://huggingface.co/blog/training-swarms-part-2",
+      "summary": "研究文章在匹配4096 token预算下比较单体、投票和多种团队通信方式。",
+      "why_it_matters": "Agent数量不能代替通信策略；事实过滤和共享上下文可能更影响准确率与成本。",
+      "application": "固定模型、任务和总token预算比较黑板、辩论、事实转发和投票，并测试错误事实传播。",
+      "technical_analysis": "文章表2：普通黑板36.9%、两轮辩论68.8%、三轮加提示84.1%、事实转发95.9%、共享上下文加转发97.2%；全信息单Agent94.2%。",
+      "evidence_note": "已读取文章实验设置、结果表和本地复现步骤。",
+      "caveats": "作者工作文章，非独立审稿结果；单一基准不能代表工具型长任务，结果对模型和提示敏感。",
       "sources": [
         {
           "ref_id": "primary",
-          "title": "OpenAI：Scaling a coordinated response to critical vulnerabilities",
-          "url": "https://openai.com/index/vulnerability-response-with-ai/"
-        },
-        {
-          "ref_id": "vendor-advisory",
-          "title": "Microsoft Security Response Center",
-          "url": "https://msrc.microsoft.com/"
+          "title": "Hugging Face: Training swarms, part 2",
+          "url": "https://huggingface.co/blog/training-swarms-part-2"
         }
       ]
     },
     {
-      "item_id": "openai-moonshot-violence-interventions-20261209",
-      "type": "news",
-      "title": "ChatGPT增加渐进式暴力风险干预：警示、结束对话与临时暂停账号",
+      "item_id": "eu-manipulation-eval-20261209",
+      "type": "policy-evaluation",
+      "title": "欧盟AI Office发布操纵风险评估及可追踪评估轨迹",
       "published_at": "2026-12-09",
       "published_at_precision": "day",
-      "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt/",
-      "summary": "OpenAI与Moonshot合作推出更早的ChatGPT产品干预，包括对持续令人担忧的暴力兴趣发出对话内提醒、结束相关会话，以及在跨会话风险持续时可能暂停账号24小时。",
-      "why_it_matters": "编辑判断：这将安全措施从单轮拒绝扩展到跨会话行为与账号层动作，也提出误判、申诉、透明度和分级干预的产品设计问题。",
-      "application": "部署高风险对话流程时设计分级措施、申诉入口、人工审查和对无害讨论的保护；分别测量提前干预比例、误报、用户求助与后续风险。",
-      "technical_analysis": "OpenAI披露其内部审查样本回溯估计约60%账号会在专家审查前触发新措施；启用干预组在试点期间表达潜在伤害意图的消息平均少43%。",
-      "evidence_note": "已读取OpenAI 12月9日说明，包含干预条件、与Moonshot合作和初步比较结果。",
-      "caveats": "数据来自OpenAI自有内部审查和产品试点，公开页面未提供足以独立复算的分组基线、样本量与误报细节；不证明风险预测准确或可普遍迁移。",
+      "canonical_url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+      "summary": "报告包含19项评估、10类操纵场景，并与Hugging Face Every Eval Ever轨迹格式配套公开部分任务选择、日志和评分依据。",
+      "why_it_matters": "公开轨迹有助复核，也揭示API安全过滤、抽样和评分方式会影响模型比较。",
+      "application": "保存题目来源、场景选择理由、API拦截、完整对话轨迹和人工评分；将安全层拦截单独报告。",
+      "technical_analysis": "报告涵盖GPT-6 Luna、Claude Sonnet 5.5、Gemini 3.8 Flash；指出长对话、多语言、消费应用工具环境覆盖不足。约六分之一Claude场景被API安全层拦截，计分方式可改变相对排名。",
+      "evidence_note": "核对欧盟委员会报告和公开轨迹说明。",
+      "caveats": "评估条件不等于真实用户受害率，不证明模型已造成操纵伤害；场景集、过滤层和评分都会影响结果。",
       "sources": [
         {
-          "ref_id": "primary",
-          "title": "OpenAI：OpenAI and Moonshot partner to introduce earlier interventions",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
-        }
-      ]
-    },
-    {
-      "item_id": "allenai-next-olmo-tpu-20261210",
-      "type": "news",
-      "title": "Ai2与Google Cloud预览下一代Olmo训练：72.6B总参数、约70%更低训练计算量",
-      "published_at": "2026-12-10",
-      "published_at_precision": "day",
-      "canonical_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "summary": "Ai2与Google Cloud披露下一代Olmo预训练进展：MoE模型总参数72.6B、每token激活约4.1B，用3072颗Cloud TPU v4和14万亿token完成预训练约17.8天。Ai2称其初步评测不低于Olmo 3 32B，同时训练计算量约少70%；模型预计2027年初发布。",
-      "why_it_matters": "编辑判断：公开训练配方跨PyTorch与JAX/TPU堆栈迁移，为可复现训练和软硬件协同提供案例；但当前模型尚未完成后训练，能力结论仍属预览。",
-      "application": "关注下一版模型时优先保存数据配方、训练曲线、TPU利用率和恢复日志；若复用跨框架流程，应先核对算子、数据顺序、loss与评测一致性。",
-      "technical_analysis": "文章称两套训练器在固定数据加载和指标记录下得到匹配loss曲线；全规模运行422小时中96.3%为训练步骤。路由消融包括专家粒度与7:1混合注意力比例。",
-      "evidence_note": "已读Ai2/Hugging Face 12月10日文章，注明后训练仍在进行，预计2027年初发布。",
-      "caveats": "算力、训练效率和能力评价由合作团队发布；约70%结论为初步比较，模型、后训练及完整评测尚未公开。",
-      "sources": [
-        {
-          "ref_id": "primary",
-          "title": "Ai2：Training the next Olmo with Google Cloud TPUs",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-        }
-      ]
-    },
-    {
-      "item_id": "nvidia-nemotron-open-data-20261210",
-      "type": "news",
-      "title": "NVIDIA整理Nemotron 3/3.5训练数据卡，扩展开放模型的数据可追溯性",
-      "published_at": "2026-12-10",
-      "published_at_precision": "day",
-      "canonical_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "summary": "NVIDIA在Hugging Face介绍Nemotron 3与3.5训练数据开放情况，并将多个预训练、后训练数据集与受训练模型关联到数据卡。",
-      "why_it_matters": "编辑判断：训练数据与模型关系更可查，有助于审核数据来源、复现实验和评估许可；“发布数据集”本身仍不等于全部训练过程完全透明。",
-      "application": "使用开放权重模型前，逐项记录模型卡、数据集版本、许可证、过滤方式、个人信息与可再分发限制；将模型权重开放度与训练数据开放度分开评估。",
-      "technical_analysis": "NVIDIA文章列举Nemotron 3 Nano/Super/Ultra和3.5 Super VL等模型相关数据卡，并援引Artificial Analysis开放度评分及Mozilla 2026年9月综述。",
-      "evidence_note": "已读取NVIDIA于12月10日在Hugging Face发布的数据开放说明。",
-      "caveats": "开放度评分与材料完整性引用自发布方或第三方报告；需分别检查具体数据卡的可下载性、许可及数据生成流程，不能据此概括所有Nemotron模型。",
-      "sources": [
-        {
-          "ref_id": "primary",
-          "title": "NVIDIA：The Open Data Behind Nemotron Models",
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
-        }
-      ]
-    },
-    {
-      "item_id": "hf-s3ream-storage-tool-20261211",
-      "type": "product",
-      "editorial_section": "ai_practice",
-      "title": "Hugging Face推出hf-s3ream：在云端并行搬运S3到模型存储桶",
-      "published_at": "2026-12-11",
-      "published_at_precision": "day",
-      "canonical_url": "https://huggingface.co/blog/hf-s3ream",
-      "summary": "Hugging Face开源hf-s3ream，可从终端或网页发起Amazon S3到Hugging Face Bucket的数据迁移；迁移任务在HF Jobs侧并行运行，不经过用户本地网络，目标场景是多TB和大量文件。",
-      "why_it_matters": "编辑判断：大型数据集迁移常被网络出口、文件数和本地机器吞吐限制；云端执行可减少数据绕行，但服务费用和跨云传输政策仍需纳入成本。",
-      "application": "迁移前用少量非敏感数据验证对象数量、校验和、失败重试、区域与权限；确认Jobs计费、S3凭证短期化、Bucket访问控制和删除回滚方案。",
-      "technical_analysis": "文章提供hf CLI扩展的安装与启动示例，并披露实测自有模型检查点Bucket迁移；服务按HF Jobs运行时长计费。",
-      "evidence_note": "已读Hugging Face官方团队12月11日教程正文；未调用付费服务或实际迁移数据。",
-      "caveats": "传输速度和可靠性由服务方案例说明；真实费用受Jobs时长、数据量、区域和存储计费影响。S3凭据权限及云端数据处理需自行审查。",
-      "sources": [
-        {
-          "ref_id": "primary",
-          "title": "Hugging Face：Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "url": "https://huggingface.co/blog/hf-s3ream"
-        }
-      ]
-    },
-    {
-      "item_id": "mcp-reference-servers-security-20261211",
-      "type": "product",
-      "editorial_section": "ai_practice",
-      "title": "MCP参考服务器v2.8.0修复Fetch资源耗尽问题，并重申Git仓库信任边界",
-      "published_at": "2026-12-11",
-      "published_at_precision": "day",
-      "canonical_url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
-      "summary": "官方参考服务器v2.8.0发布，MCP Fetch限制压缩响应的编码后读取量并统一页面简化任务的60秒截止时间、内存限制及并发数；Filesystem更新至2.4.3。Git MCP服务器则明确遵循Git自身信任模型，不再替用户防护不可信仓库内的配置、钩子等行为。",
-      "why_it_matters": "编辑判断：MCP工具安全不只看模型提示或工具输入校验，还取决于数据面DoS限制和底层Git信任假设；更新后部署配置仍必须限定可访问仓库。",
-      "application": "核对MCP Fetch低于2026.12.11与Filesystem低于2.4.3的部署；对MCP Git仅开放可信工作目录，使用隔离容器和最小凭证，并审计仓库钩子、配置与属性文件。",
-      "technical_analysis": "发布说明称压缩后响应读取上限曾无法限制编码字节，并补齐先前v2.7未完成的请求超时/内存约束；Git MCP依赖Git的safe.directory语义来判断仓库信任。",
-      "evidence_note": "已读取modelcontextprotocol/servers官方v2.8.0 release说明与修复表。",
-      "caveats": "这是该参考服务器仓库的版本公告，不代表所有MCP实现均已修复；运行前仍需确认所安装包版本、调用者权限和所在仓库是否可信。",
-      "sources": [
-        {
-          "ref_id": "primary",
-          "title": "MCP Reference Servers v2.8.0 release",
-          "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0"
+          "ref_id": "commission",
+          "title": "European Commission report",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"
         },
         {
-          "ref_id": "security-advisory",
-          "title": "GHSA-hv7x-73r7-c6pf",
-          "url": "https://github.com/advisories/GHSA-hv7x-73r7-c6pf"
+          "ref_id": "traces",
+          "title": "Hugging Face evaluation traces",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
         }
       ]
     },
     {
-      "item_id": "langgraph-transcriptchannel-20261208",
-      "type": "product",
-      "editorial_section": "ai_practice",
-      "title": "LangGraph 1.3加入TranscriptChannel，补强持久化运行记录与恢复语义",
-      "published_at": "2026-12-08",
+      "item_id": "deepmind-canos-20261211",
+      "type": "research",
+      "title": "DeepMind CANOS将电网控制建模为可学习的优化问题",
+      "published_at": "2026-12-11",
       "published_at_precision": "day",
-      "canonical_url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
-      "summary": "LangGraph 1.3.0于12月8日发布，主线变更包含TranscriptChannel；随后的1.3.1–1.3.3继续完善其写入版本标记、并发线程恢复及失败保存时停止异步运行等行为。",
-      "why_it_matters": "编辑判断：有持久运行状态的Agent需要可恢复、可追溯的对话/执行轨迹；channel语义变化可能影响自定义存储、流式客户端和重放逻辑。",
-      "application": "升级前在测试环境覆盖checkpoint往返、重复写入、并发run、取消传播、持久化错误和历史数据兼容；确认SDK/CLI版本约束后逐步发布。",
-      "technical_analysis": "官方release日志列出TranscriptChannel接入Pregel、对未变更写入更新channel版本、并行线程完成等待以及保存失败时停止异步运行的修复。",
-      "evidence_note": "已核对LangGraph GitHub官方release页，所列1.3.x子版本和提交变更均来自release说明。",
-      "caveats": "小版本更新说明不能替代应用级迁移测试；只有采用相关channel、checkpoint或异步运行路径的应用会直接受影响。",
+      "canonical_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST与CANOS-Switch结合图神经网络和可微潮流求解器，为移相变压器和网络开关预测控制设置以缓解输电拥塞。",
+      "why_it_matters": "学习模型嵌入物理约束，可加速方案筛选并保留与传统优化器的比较路径。",
+      "application": "先在离线网架复现；按安全约束、过载率、耗时和极端故障评估，部署前进行调度专家影子运行。",
+      "technical_analysis": "DeepMind在含1,000多个站点/线路和29台PST的合成网络报告过载减少31%，速度快100–1,000倍；15开关网络相对近似求解器降过载21%，准确优化器20%。",
+      "evidence_note": "已读Google DeepMind官方介绍及其论文链接。",
+      "caveats": "主要证据来自模拟网络和公开数据，不可直接推断真实电网运行收益；速度受硬件和求解器条件影响。",
       "sources": [
         {
           "ref_id": "primary",
-          "title": "LangGraph 1.3.0 release",
-          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0"
-        },
-        {
-          "ref_id": "follow-up",
-          "title": "LangGraph releases 1.3.1–1.3.3",
-          "url": "https://github.com/langchain-ai/langgraph/releases"
+          "title": "Google DeepMind CANOS",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
         }
       ]
     },
     {
-      "item_id": "paper-arxiv-2512.12309",
-      "paper_id": "arXiv:2512.12309",
+      "item_id": "google-transcribe-20261210",
+      "type": "product",
+      "title": "Gemini Transcribe推出实时与批量语音转写模型",
+      "published_at": "2026-12-10",
+      "published_at_precision": "day",
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-transcribe-1/",
+      "summary": "Google发布Gemini Transcribe Live 1和Transcribe 1，分别面向流式转写和录音批处理，并提供多语言、时间戳与说话人分离。",
+      "why_it_matters": "实时与批量接口分开，适合不同录音工作流；仍需验证噪声、口音和分块漏字。",
+      "application": "用获许可的录音按噪声、口音、重叠说话和长静音分层测WER、时间戳误差、说话人错误与延迟。",
+      "technical_analysis": "Google称Live 1支持88种语言和定制词表；批量模型最长处理8小时、支持93种语言、词级时间戳及最多8人分离（说明适用于短于15分钟录音）。",
+      "evidence_note": "已读Google官方说明及其引用的Voice Arena、Artificial Analysis比较。",
+      "caveats": "性能为Google披露且公开细节有限；语种列表不保证方言与噪声条件下同等表现。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "Google Gemini Transcribe 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-transcribe-1/"
+        }
+      ]
+    },
+    {
+      "item_id": "qvac-transcribepsy2-20261210",
+      "type": "open-source",
+      "title": "QVAC发布两款可本地部署的欧洲语音识别模型",
+      "published_at": "2026-12-10",
+      "published_at_precision": "day",
+      "canonical_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "summary": "TranscribePsy2提供约0.6B参数、25种欧洲语言版本和约254M参数、8种语言轻量版；文章给出低比特GGUF及本地推理路径。",
+      "why_it_matters": "小模型和本地运行可能适合低延迟与数据控制场景，但榜单表现不等于业务音频质量。",
+      "application": "核验模型卡许可证、语言、训练数据；在目标硬件测量化WER、实时因子、内存和长音频稳定性。",
+      "technical_analysis": "作者称0.6B版本在Open ASR Leaderboard各测试集超过Parakeet-TDT-0.6B-v3，轻量版较前代同规模错误数少25%。",
+      "evidence_note": "已读Hugging Face发布文章及其模型/代码链接。",
+      "caveats": "排行榜结论为发布方自述；业务录音可能与测试集差异很大，实施前需审许可证。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "QVAC TranscribePsy2",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+        }
+      ]
+    },
+    {
+      "item_id": "hf-weathernext-tutorial-20261214",
+      "type": "practice",
+      "title": "Hugging Face发布WeatherNext2预测及波浪高度微调教程",
+      "published_at": "2026-12-14",
+      "published_at_precision": "day",
+      "canonical_url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+      "summary": "教程演示加载社区转换的WeatherNext2权重、单次/集合预报及LoRA波浪高度微调。底层Transformers支持已于12月4日v5.26.0发布，本条是窗口内新教程，不是新模型。",
+      "why_it_matters": "教程提供特定变量微调路径，便于检验天气模型迁移，也给出可复核的数据时间范围。",
+      "application": "固定ERA5/HRES数据、训练/验证时间切分及持久性基线，再按区域、季节和极端天气评估。",
+      "technical_analysis": "教程称使用2019–20 ERA5训练、2021年3–12月评测波浪高度，相比持久性误差改善约70%；温度和风较ERA5提升约15–30%，500hPa位势高度误差变差约5–9%。",
+      "evidence_note": "已读12月14日教程及12月4日Transformers v5.26.0发布记录，避免重复底层支持更新。",
+      "caveats": "数据和结果来自作者团队；再分析数据验证不能证明未来天气或任意区域有效，模型转换和指标定义影响比较。",
+      "sources": [
+        {
+          "ref_id": "tutorial",
+          "title": "Hugging Face: Forecasting weather with Transformers",
+          "url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers"
+        },
+        {
+          "ref_id": "release",
+          "title": "Transformers v5.26.0",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0"
+        }
+      ]
+    },
+    {
+      "item_id": "cvpr2026-lit-lora-2603-26929",
       "type": "paper",
-      "editorial_section": "daily_paper",
+      "editorial_section": "deep_dive",
+      "paper_id": "arXiv:2603.26929",
       "conference": "CVPR",
       "conference_year": 2026,
-      "analysis_date": "2026-12-13",
-      "title": "每日论文深读 · CVPR 2026｜WeDetect：把开放词汇检测改写为检索",
-      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fu_WeDetect_Fast_Open-Vocabulary_Object_Detection_as_Retrieval_CVPR_2026_paper.pdf",
-      "summary": "WeDetect用双塔视觉/文本表示，把开放词汇物体检测建成共享空间中的区域检索；进一步扩展为通用候选框生成与指代表达分类。论文原始收录于CVPR 2026，本期为历史会议论文分析，不计入最近7天新闻。",
-      "why_it_matters": "编辑判断：核心工程思路是预计算可复用图像区域表示，把昂贵的逐类别跨模态融合或逐token定位，替换为缓存特征与轻量相似度/并行分类；适合高类别数、重复查询和历史图像检索。",
-      "application": "若任务需要海量类别或反复检索旧图像，可先只复现WeDetect-Uni并测召回、索引大小和新类别精度；真实部署需另测目标域长尾、误报和硬件吞吐。",
-      "technical_analysis": "正文§2–§6报告三组模型：WeDetect双塔开放词汇检测、WeDetect-Uni通用候选框与局部物体检索、WeDetect-Ref对候选区域并行分类。作者报告WeDetect-Tiny在LVIS上62.5fps；表1给出33M参数、640×640下31.4 LVIS AP，对比YOLO-World-L为26.8 AP、54.6fps。",
-      "evidence_note": "CVF正式CVPR 2026论文集页及PDF确认收录；已阅读全文并核对表1、表3、表6、表7及训练流程。稳定ID为arXiv:2512.12309。作者代码仓库已核实存在。",
-      "deep_dive": [
-        {
-          "heading": "研究问题与创新",
-          "content": "开放词汇检测以自然语言类别识别未知类别，但融合式模型常对每组文本重复计算、图像特征难跨查询复用。作者将其改写为区域与文本嵌入的检索匹配，并把候选生成、历史图库检索和复杂指代定位统一为候选框上的检索/分类。"
-        },
-        {
-          "heading": "方法流程",
-          "content": "WeDetect以预训练CLIP初始化文本编码器和视觉编码器，视觉主干使用具多尺度特征的ConvNeXt；经过图文/区域对齐及分阶段训练后，以图像网格特征和类别文本向量点积得到检测分数。作者建立自动数据引擎，用SAM掩码、目标候选与视觉语言标注器生成多粒度类别标签，形成约1500万图像、3.3亿框。WeDetect-Uni冻结检测器，只学习objectness prompt产生通用候选；将候选区域特征缓存后，查询类别只需点积。WeDetect-Ref用Qwen3-VL接收图像、文本和区域token，通过二分类头一次并行判别目标区域，避免逐token生成框坐标。"
-        },
-        {
-          "heading": "实验与消融（正文§6，表1、表3、表6、表7）",
-          "content": "表1在LVIS、COCO-O、ODinW等零样本集评测。WeDetect-Tiny在640×640输入、33M参数条件下，LVIS AP为31.4、速度62.5fps；表中YOLO-World-L为26.8 AP、54.6fps。对比来自论文列出的各方法和硬件/测速设置，非独立复跑。表3以固定100/300 proposals比较COCO、LVIS、PACO-LVIS的零样本候选召回；300框时WeDetect-Large-Uni在LVIS AR为65.1，UPN fine-grained为57.2。表6在LVIS minival消融：完整模型47.3 AP；去掉细粒度标签45.1，去掉分阶段训练45.5，显示标签粒度和训练次序影响结果。表7对Ref模型消融：将sigmoid focal loss换BCE时COCO AP从47.5降到43.1；删除负检测数据时降至42.1，说明负样本和拒识训练重要；每物体25 token只带来有限收益并显著增大上下文。"
-        },
-        {
-          "heading": "局限与应用价值",
-          "content": "主要复现门槛是数据规模与训练成本：3.3亿框由作者自动标注，类别多粒度标签和筛选质量会影响开放词汇覆盖；作者速度结果依赖其测试硬件，不能直接等同目标环境。候选框上限也可能漏掉未召回的小物体，缓存会占用索引存储。论文适用于重复查询图库、开放类别盘点、细粒度图像检索与自然语言指向目标；不宜直接假设能覆盖任意领域词汇或安全关键场景。"
-        },
-        {
-          "heading": "复现条件与步骤",
-          "content": "作者代码仓库WeChatCV/WeDetect标注为官方实现，并提供推理/微调与ONNX部署代码；全量训练还需要论文所述大规模训练语料与算力。本次未运行复现。建议：①固定仓库commit、checkpoint及许可；②先用官方推理权重在LVIS/COCO验证表1指标和fps测试口径；③按统一proposal数复现表3召回；④在自有标注样本检查类名同义词、长尾、小目标和负类；⑤如需从头训练，再按附录对齐SAM伪标注、筛选、文本粒度采样和分阶段训练，并记录硬件、样本版本和随机种子。"
+      "analysis_date": "2026-12-15",
+      "title": "CVPR 2026深读：LIT-LoRA让视频分割纠正影响后续帧",
+      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Live_Interactive_Training_for_Video_Segmentation_CVPR_2026_paper.pdf",
+      "summary": "论文研究用户纠正是否只修复当前帧。LIT在推理时用纠正对SAM2的轻量LoRA适配器在线更新，使反馈可影响后续帧。",
+      "why_it_matters": "编辑判断：视频标注瓶颈不仅是单帧精度，还包括纠错能否持续减少后续工作量；在线适配提供了可量化路径。",
+      "application": "先复现作者VOST流程，测纠正次数和总耗时；再测目标切换、长视频漂移和真实标注员输入，并允许重置适配器。",
+      "technical_analysis": "冻结SAM2主干，仅更新约35K可训练LoRA参数（约占全模型0.01%）；用户修正后在线学习，视频流组切换时重置。作者在VOST、LVOSv2、MOSEv2、SA-V验证/测试上逐帧单遍评测，以IoU 0.5/0.75阈值统计修正量和时间。表1报告IoU .5时纠正数减少18.16%–33.51%、估算时间降低18.01%–29.94%。",
+      "evidence_note": "核对CVF CVPR 2026正式论文PDF并阅读全文；以arXiv:2603.26929作稳定标识；分析表1、表2、表6、方法和用户研究。",
+      "caveats": "作者报告在线更新在RTX Ada 6000上约0.5±0.2秒/次纠正。人工研究仅6名志愿者、每人8段VOST视频；主要证据仍来自基准和模拟纠正，时间收益依赖标注流程假设。",
+      "deep_dive": {
+        "research_question": "SAM2用用户纠正修正当前帧后，后续帧仍可能重复同类错误。能否以低额外参数和计算量在线适配，让反馈改善后续帧？",
+        "innovations": [
+          "把交互纠正作为在线监督更新，而非只覆盖当前输出。",
+          "冻结主干，仅用约35K参数LoRA适配，降低训练成本。",
+          "视频流切换时重置适配状态，隔离独立任务。"
+        ],
+        "method_flow": [
+          "SAM2预测当前帧并交给标注者检查。",
+          "预测不足时用户给纠正点；模拟设置最多三次点击后给完整掩码。",
+          "用纠正更新LoRA，再处理后续帧。",
+          "流组切换时重置状态，统计IoU达标所需纠正和时间。"
+        ],
+        "experiments_and_ablations": [
+          "表1：VOST、LVOSv2、MOSEv2、SA-V验证/测试，比较SAM2与LIT逐对象逐帧交互；IoU .5/.75报告纠正数及换算时间。.5时纠正降低18.16–33.51%，时间下降18.01–29.94%。",
+          "表2、表6：比较完整LIT、替换解码器、去持续学习、多组LoRA和全量微调；全量微调约3.3M参数，为35K方案约100倍。",
+          "训练轮次消融：5至40轮收益增加后趋缓；60至100轮额外收益不足约2个百分点。",
+          "6名志愿者各标8段VOST视频的用户研究报告纠正数少41.92%、时间少23.04%；样本很小，仅为初步证据。"
+        ],
+        "limitations": [
+          "多数结果来自基准和模拟交互，真实用户研究只有6人。",
+          "时间节省依据SAM2统计及论文流程假设换算，产线结果随视频、帧率、目标数和人工策略变化。",
+          "在线适配引入计算成本；论文测得约0.5±0.2秒/纠正，目标硬件需重测。",
+          "在线状态需按流隔离和重置，实际系统需测试长视频漂移和切换错误。"
+        ],
+        "reproducibility": {
+          "requirements": "CVF全文、作者代码、SAM2权重许可、VOST/LVOSv2/MOSEv2/SA-V数据权限和GPU。论文计时硬件为RTX Ada 6000。",
+          "steps": [
+            "固定作者代码commit、依赖、SAM2 checkpoint和数据版本；按许可申请数据。",
+            "先复现SAM2基线，再固定划分、对象、提示及模拟纠错。",
+            "逐帧评测IoU .5/.75纠正数、适配耗时和总标注时间。",
+            "复现表2/表6的轻量适配、去持续学习、多LoRA及全量微调，并检查流切换重置。",
+            "扩大真实标注者研究，报告配对区间、失败/重置、长视频漂移和完整任务耗时。"
+          ],
+          "code_url": "https://github.com/YoungXinyu1802/LIT-LoRA",
+          "code_status": "作者仓库已核实存在；复现前固定commit并核对权重和数据许可。"
         }
-      ],
-      "caveats": "实验数值均为作者报告；不同模型的分辨率、硬件与训练数据并不完全相同。论文本身采用大规模自建标注数据，若数据不可用，完整复现会受限。",
-      "authors": [
-        "Shenghao Fu",
-        "Yukun Su",
-        "Fengyun Rao",
-        "Jing Lyu",
-        "Xiaohua Xie",
-        "Wei-Shi Zheng"
-      ],
+      },
       "sources": [
         {
-          "ref_id": "proceedings",
-          "title": "CVF CVPR 2026论文集正式条目",
-          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Fu_WeDetect_Fast_Open-Vocabulary_Object_Detection_as_Retrieval_CVPR_2026_paper.html"
-        },
-        {
-          "ref_id": "paper",
-          "title": "CVF论文全文PDF",
-          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fu_WeDetect_Fast_Open-Vocabulary_Object_Detection_as_Retrieval_CVPR_2026_paper.pdf"
+          "ref_id": "cvf",
+          "title": "CVF Open Access正式论文PDF",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Live_Interactive_Training_for_Video_Segmentation_CVPR_2026_paper.pdf"
         },
         {
           "ref_id": "arxiv",
-          "title": "arXiv预印本稳定标识",
-          "url": "https://arxiv.org/abs/2512.12309"
+          "title": "arXiv:2603.26929",
+          "url": "https://arxiv.org/abs/2603.26929"
         },
         {
           "ref_id": "code",
-          "title": "作者官方代码",
-          "url": "https://github.com/WeChatCV/WeDetect"
+          "title": "作者代码仓库",
+          "url": "https://github.com/YoungXinyu1802/LIT-LoRA"
         }
       ]
     },
     {
-      "item_id": "github-R_kgDOVtuyCQ",
+      "item_id": "github-kettu-20261215",
       "type": "github",
       "editorial_section": "github_radar",
       "radar_lane": "new",
-      "title": "新项目观察 · githubnext/projections：把代码库结构与变更做成可重复视图",
-      "canonical_url": "https://github.com/githubnext/projections",
-      "summary": "GitHub Next的Projections原型把静态提取、版本/PR差异比较和可视化渲染拆成组件，可用来呈现模块依赖、服务架构、数据库模式、CI流水线或安全策略。",
-      "why_it_matters": "对大型仓库，结构化视图可能补充逐行代码审查，帮助团队聚焦架构与变更影响；其确定性提取和比较组件也便于接进CI或代码审查流程。",
-      "application": "选择一类稳定信息（如依赖图或安全策略），配置提取器并对两个commit做差；把展示结果与人工review核对后，再决定是否在PR里生成。",
-      "technical_analysis": "仓库README将其定位为GitHub Next早期探索，采用Extractor→Comparator→Renderer三部分；MIT许可。项目创建于2026-11-14，快照观测1162 Stars，近期代码活动仅作为候选发现，不代表增长。",
-      "evidence_note": "读取GitHub仓库README、About、MIT许可与文件结构；未安装、执行或审查代码。",
-      "caveats": "这是prototype而非成熟的通用架构审查产品；输出完整性取决于团队自定义提取器，Star数不证明质量或采用率。",
-      "created_at": "2026-11-14T00:28:16Z",
-      "pushed_at": "2026-12-13T14:44:04Z",
+      "title": "新项目观察：Kettu把多种编码Agent放进桌面工作台",
+      "published_at": "2026-12-15",
+      "published_at_precision": "observation-date",
+      "canonical_url": "https://github.com/KettuAI/Kettu",
+      "summary": "README称Kettu是桌面工作台，可在多窗格管理49种编码Agent，提供审批关卡、工件和工作流，并支持本地优先及远程/移动端访问。",
+      "why_it_matters": "编辑判断：统一工作区若能并行运行不同CLI代理并保留审批与产物记录，可能便于比较输出和管理人工把关；项目仍快速变化。",
+      "application": "在非生产代码库试用；核验代理命令、工作目录边界、审批策略、远程访问和加密实现。",
+      "technical_analysis": "GitHub API观测约1,202 stars；创建时间2026-10-20。仓库标示AGPL-3.0。",
+      "evidence_note": "已读取GitHub README、创建时间与许可证；2026-12-15T13:50:26.490Z观测，暂无符合20–28小时的有效前次快照。",
+      "caveats": "stars_delta和增长率为null，总stars不代表日增量。功能声明未经独立安全审计；评估远程接入和代理权限。",
       "github_metrics": {
-        "stars": 1162,
-        "observed_at": "2026-12-13T14:51:15.753Z",
+        "stars": 1202,
+        "observed_at": "2026-12-15T13:50:26.490Z",
+        "stars_delta": null,
+        "previous_observed_at": null,
+        "growth_percent": null,
+        "license": "AGPL-3.0"
+      },
+      "sources": [
+        {
+          "ref_id": "repo",
+          "title": "Kettu GitHub repository",
+          "url": "https://github.com/KettuAI/Kettu"
+        }
+      ]
+    },
+    {
+      "item_id": "github-agent-vscreen-20261215",
+      "type": "github",
+      "editorial_section": "github_radar",
+      "radar_lane": "new",
+      "title": "新项目观察：Agent VScreen为Android代理提供隔离虚拟屏幕",
+      "published_at": "2026-12-15",
+      "published_at_precision": "observation-date",
+      "canonical_url": "https://github.com/kilolonion/agent-vscreen",
+      "summary": "Agent VScreen为Android创建由CLI、MCP或HTTP控制的虚拟显示环境；代理可在独立屏幕操作应用，用户仍可使用主屏并查看、接管或停止操作。",
+      "why_it_matters": "编辑判断：隔离显示和可接管机制为移动GUI代理提供一种人机协作设计；同时Shizuku/root权限需要认真审查威胁模型。",
+      "application": "仅在测试设备评估；核查Shizuku/root权限、令牌范围、网络监听和生物识别/PIN确认；勿向不可信Agent开放设备控制。",
+      "technical_analysis": "README要求Android 11及Shizuku或root，实验性网络暴露默认关闭；仓库注明MIT。",
+      "evidence_note": "已读README和仓库元数据；创建时间2026-11-07；2026-12-15T13:50:28.927Z观测，历史快照不在有效20–28小时区间。",
+      "caveats": "stars_delta和增长率为null；创建时间与最近提交不能证明Star飙升或产品首发。高权限功能未经独立安全审计。",
+      "github_metrics": {
+        "stars": 285,
+        "observed_at": "2026-12-15T13:50:28.927Z",
         "stars_delta": null,
         "previous_observed_at": null,
         "growth_percent": null,
@@ -431,55 +400,9 @@
       },
       "sources": [
         {
-          "ref_id": "primary",
-          "title": "GitHub Next Projections README及仓库元数据",
-          "url": "https://github.com/githubnext/projections"
-        },
-        {
-          "ref_id": "license",
-          "title": "MIT license",
-          "url": "https://github.com/githubnext/projections/blob/main/LICENSE"
-        }
-      ]
-    },
-    {
-      "item_id": "github-R_kgDOWGyZXA",
-      "type": "github",
-      "editorial_section": "github_radar",
-      "radar_lane": "new",
-      "title": "新项目观察 · qtx-es/brash：给Bash、Zsh和Fish增加可配置终端命令栏",
-      "canonical_url": "https://github.com/qtx-es/brash",
-      "summary": "brash是Rust实现的shell wrapper，为bash/zsh/fish增加固定命令栏、Git状态提示、命令历史与输出检索、补全及可切换布局，同时保留原shell命令、别名、作业和全屏程序。",
-      "why_it_matters": "它围绕现有shell工作流增强可见性和命令复用，而非另造一套shell语法；对远程运维、长命令与多项目终端操作有明确试用场景。",
-      "application": "先在一次性容器或非生产账号按README构建/安装；重点验证login shell、ssh host command、全屏程序、命令记录中的token遮蔽和配置回滚。",
-      "technical_analysis": "仓库说明Linux/WSL/macOS、x86-64与ARM64单一静态二进制目标；Apache-2.0与MIT双许可。项目创建于2026-12-04，快照观测12 Stars，近期有提交记录。",
-      "evidence_note": "已读GitHub README、安装指南、源文件目录与双许可证文件；没有运行安装脚本。",
-      "caveats": "新项目观察，不是增长榜；Stars增长因无20–28小时基线为null。README提供curl管道安装命令，生产环境安装前应先审阅脚本和shell启动配置。",
-      "created_at": "2026-12-04T13:02:46Z",
-      "pushed_at": "2026-12-12T14:50:55Z",
-      "github_metrics": {
-        "stars": 12,
-        "observed_at": "2026-12-13T14:51:11.258Z",
-        "stars_delta": null,
-        "previous_observed_at": null,
-        "growth_percent": null,
-        "license": "Apache-2.0"
-      },
-      "sources": [
-        {
-          "ref_id": "primary",
-          "title": "qtx-es/brash README及仓库元数据",
-          "url": "https://github.com/qtx-es/brash"
-        },
-        {
-          "ref_id": "guide",
-          "title": "brash使用指南",
-          "url": "https://github.com/qtx-es/brash/blob/main/GUIDE.md"
-        },
-        {
-          "ref_id": "license",
-          "title": "Apache-2.0与MIT许可文件",
-          "url": "https://github.com/qtx-es/brash"
+          "ref_id": "repo",
+          "title": "Agent VScreen GitHub repository",
+          "url": "https://github.com/kilolonion/agent-vscreen"
         }
       ]
     }
