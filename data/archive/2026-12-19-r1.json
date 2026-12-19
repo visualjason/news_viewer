@@ -1,0 +1,390 @@
+{
+  "schema_version": "1.0",
+  "issue_date": "2026-12-19",
+  "revision": 1,
+  "generated_at": "2026-12-19 22:45:00",
+  "window": {
+    "start": "2026-12-12 22:45:00",
+    "end": "2026-12-19 22:45:00",
+    "timezone": "Asia/Shanghai",
+    "lookback_days": 7
+  },
+  "briefing": {
+    "headline": "实时多模态、代理工程与视觉效率：12月19日 AI 日报",
+    "takeaway": "实时语音视频和高频子代理进入产品，工程团队同时关注可检查的界面、训练和评测轨迹。",
+    "actions": [
+      "以真实任务对照成功率、时延和成本。",
+      "升级分词器前回归测试Unicode与token ID。",
+      "为代理保存证据和人工审批记录。"
+    ]
+  },
+  "selection_notes": "滚动7天，按历史URL去重；论文和GitHub观察独立列出。厂商指标为自报。",
+  "source_coverage": [
+    {
+      "id": "arxiv-ai",
+      "status": "checked-partial",
+      "note": "检查cs.AI近期列表；未将预印本作为会议新闻。"
+    },
+    {
+      "id": "huggingface-blog",
+      "status": "checked-partial",
+      "note": "选入Tokenizers、Qwen4、SmolSwarm和Molmo文章。"
+    },
+    {
+      "id": "independent-evaluations",
+      "status": "checked-partial",
+      "note": "检查METR等渠道；未核实到适合入选的独立新评测，厂商指标单独标注。"
+    },
+    {
+      "id": "langchain",
+      "status": "checked-partial",
+      "note": "查看官方发布页，版本更新缺少足够独立工程增量证据。"
+    },
+    {
+      "id": "llamaindex",
+      "status": "checked-partial",
+      "note": "选入OCRia与BackOfficeBench。"
+    },
+    {
+      "id": "modelcontextprotocol",
+      "status": "checked-partial",
+      "note": "检查协议主页，未核实到新的规范发布。"
+    },
+    {
+      "id": "openai-news",
+      "status": "checked-partial",
+      "note": "选入视频语音、交互界面和研究监督文章。"
+    },
+    {
+      "id": "mcp-registry-practice",
+      "status": "checked-partial",
+      "note": "目录页面未提供足够可核验的新实践。"
+    },
+    {
+      "id": "tinyfish-practice-discovery",
+      "status": "checked-partial",
+      "note": "检查官网，未调用付费服务；无合格实践入选。"
+    }
+  ],
+  "coverage_gaps": [
+    "GitHub候选 558，实际查询 48，非全站排名；无有效日基线。",
+    "动态目录及独立评测渠道仅部分覆盖；未访问正文不作事实推断。"
+  ],
+  "items": [
+    {
+      "item_id": "gpt-live-12-20261219",
+      "type": "product",
+      "title": "GPT Live 1.2支持同时看、听和说",
+      "published_at": "2026-12-18",
+      "published_at_precision": "day",
+      "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "summary": "OpenAI推出全双工视频语音模型，支持实时摄像头与手机屏幕共享。",
+      "why_it_matters": "编辑判断：连续交互可减少轮流上传截图的步骤。",
+      "application": "用有许可的场景测抢话、延迟与隐私边界。",
+      "technical_analysis": "OpenAI报告视频和语音各五项基准中四项领先或持平。",
+      "evidence_note": "已读取原始发布页正文。",
+      "caveats": "对比由发布方提供，真实网络环境需要复测。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "GPT Live 1.2支持同时看、听和说",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        }
+      ]
+    },
+    {
+      "item_id": "openai-intelligent-ui-20261219",
+      "type": "practice",
+      "title": "ChatGPT用编译器和原生组件呈现交互答案",
+      "published_at": "2026-12-18",
+      "published_at_precision": "day",
+      "canonical_url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "summary": "OpenAI介绍Intelligent UI的响应格式、服务端编译器、客户端运行时及原生渲染器。",
+      "why_it_matters": "编辑判断：结构化输出为交互界面提供可控的渲染路径。",
+      "application": "在产品内先用受限组件协议验证流式渲染和回退。",
+      "technical_analysis": "文章展示计算、对比和交互卡片示例。",
+      "evidence_note": "已读取原始发布页正文。",
+      "caveats": "这是架构说明，不能据此推断所有平台和场景均支持。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "ChatGPT用编译器和原生组件呈现交互答案",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui/"
+        }
+      ]
+    },
+    {
+      "item_id": "openai-oversight-20261219",
+      "type": "research",
+      "title": "OpenAI研究人类如何监督代理开展AI研究",
+      "published_at": "2026-12-18",
+      "published_at_precision": "day",
+      "canonical_url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "summary": "研究观察研究人员对代理实验决策的理解，并访谈十名承担重要决策的员工。",
+      "why_it_matters": "编辑判断：代理汇总证据可能遗漏关键假设，人工审核需要保留原始轨迹。",
+      "application": "对实验设计记录假设、数据来源、复核人和决策依据。",
+      "technical_analysis": "访谈指出代理可加快检索与绘图，但遗漏可能未被发现。",
+      "evidence_note": "已读取原始发布页正文。",
+      "caveats": "公司内部调查和访谈不能代表所有研究团队。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "OpenAI研究人类如何监督代理开展AI研究",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/"
+        }
+      ]
+    },
+    {
+      "item_id": "gemini-helium-20261219",
+      "type": "product",
+      "title": "Gemini Helium面向高频工作流与并行子代理",
+      "published_at": "2026-12-18",
+      "published_at_precision": "day",
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary": "Google推出Helium，面向编码和多步任务，可通过Gemini API与AI Studio使用。",
+      "why_it_matters": "编辑判断：成本与时延影响子代理能否大规模并行。",
+      "application": "以相同任务和工具预算比较成功率、总成本及P95延迟。",
+      "technical_analysis": "Google称默认推理达到Hydrogen最高分数时输出token少逾40%，定价每百万输入1.50美元、输出7.50美元。",
+      "evidence_note": "已读取原始发布页正文。",
+      "caveats": "性能来自发布方及所引榜单；价格和可用范围以服务页面为准。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "Gemini Helium面向高频工作流与并行子代理",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      ]
+    },
+    {
+      "item_id": "qwen4-harness-20261219",
+      "type": "research",
+      "title": "Qwen4适配器尝试让多个推理档位共享训练",
+      "published_at": "2026-12-18",
+      "published_at_precision": "day",
+      "canonical_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "summary": "团队在Pi代理内用TRL异步GRPO训练Qwen4 35B A3B的LoRA，覆盖low、high和xhigh。",
+      "why_it_matters": "编辑判断：同一适配器覆盖多个档位有助于降低维护成本。",
+      "application": "在固定工具预算下按档位比较成功率、输出token和调用次数。",
+      "technical_analysis": "作者在SWE-bench Pro Hard报告high档69.3%平均成功率；相对基础模型low档，已解决尝试的输出token少21%。",
+      "evidence_note": "已读取原始发布页正文。",
+      "caveats": "测试只比较共同解决的任务，不能外推到所有仓库。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "Qwen4适配器尝试让多个推理档位共享训练",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+        }
+      ]
+    },
+    {
+      "item_id": "hf-tokenizers-20261219",
+      "type": "open-source",
+      "title": "Tokenizers 1.0重写关键路径并检查分词兼容",
+      "published_at": "2026-12-16",
+      "published_at_precision": "day",
+      "canonical_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "summary": "新版使用SIMD预分词、缓存与哈希查找，并提供多语言运行绑定。",
+      "why_it_matters": "编辑判断：吞吐提升可能减轻训练数据预处理瓶颈。",
+      "application": "升级前用业务语料比较token ID，特别检查Unicode和罕见文字。",
+      "technical_analysis": "作者称最快比0.23快50倍，所测编码中99.99%产生相同ID。",
+      "evidence_note": "已读取原始发布页正文。",
+      "caveats": "上限依赖输入和硬件；部分BERT风格分词器存在差异。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "Tokenizers 1.0重写关键路径并检查分词兼容",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release"
+        }
+      ]
+    },
+    {
+      "item_id": "hf-smolswarm-20261219",
+      "type": "research",
+      "title": "SmolSwarm用自蒸馏训练小模型协作",
+      "published_at": "2026-12-17",
+      "published_at_precision": "day",
+      "canonical_url": "https://huggingface.co/blog/smolswarm",
+      "summary": "作者从成功协作轨迹学习，让小模型在群体中承担任务，并比较协作与单体表现。",
+      "why_it_matters": "编辑判断：训练协作行为可能比单纯增加代理更节省预算。",
+      "application": "在同一任务集和总token预算下比较单体与协作。",
+      "technical_analysis": "文章讨论协作轨迹生成、自蒸馏和延迟。",
+      "evidence_note": "已读取原始发布页正文。",
+      "caveats": "作者实验，效果依赖任务和通信方式。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "SmolSwarm用自蒸馏训练小模型协作",
+          "url": "https://huggingface.co/blog/smolswarm"
+        }
+      ]
+    },
+    {
+      "item_id": "molmo-vllm-20261219",
+      "type": "open-source",
+      "title": "Molmo 3在vLLM中接入分割与空间指示输出",
+      "published_at": "2026-12-17",
+      "published_at_precision": "day",
+      "canonical_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary": "团队介绍vLLM Omni如何接收点或掩码输入并返回指示和分割头结果。",
+      "why_it_matters": "编辑判断：结构化空间输出可接入视觉标注与检索。",
+      "application": "核对模型版本、坐标归一化和输出头，再用标注图验证。",
+      "technical_analysis": "实现通过预处理把位置编码带入模型并由后处理返回结果。",
+      "evidence_note": "已读取原始发布页正文。",
+      "caveats": "属于作者工程说明，部署吞吐需要自行测量。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "Molmo 3在vLLM中接入分割与空间指示输出",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+        }
+      ]
+    },
+    {
+      "item_id": "llama-ocria-20261219",
+      "type": "product",
+      "title": "LlamaIndex更新OCRia 1.7改善图表解析",
+      "published_at": "2026-12-17",
+      "published_at_precision": "day",
+      "canonical_url": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
+      "summary": "OCRia 1.7提供4B和2B版本，改进图表轴值和复杂表格重读。",
+      "why_it_matters": "编辑判断：文档问答依赖图表与表格的精确提取。",
+      "application": "用带合并单元格和双轴图的文档对照人工标注。",
+      "technical_analysis": "厂商ParseBench-2中Agentic整体由87.49升至90.09，图表由77.33升至83.60。",
+      "evidence_note": "已读取原始发布页正文。",
+      "caveats": "为厂商评测，不能代表所有文档。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "LlamaIndex更新OCRia 1.7改善图表解析",
+          "url": "https://www.llamaindex.ai/blog/introducing-ocria-1-7"
+        }
+      ]
+    },
+    {
+      "item_id": "llama-backoffice-20261219",
+      "type": "research",
+      "title": "BackOfficeBench考查代理跨天处理文档任务",
+      "published_at": "2026-12-14",
+      "published_at_precision": "day",
+      "canonical_url": "https://www.llamaindex.ai/blog/introducing-backofficebench",
+      "summary": "基准模拟退款、专利等后台工作，任务后果跨多个工作日延续。",
+      "why_it_matters": "编辑判断：长期状态与错误累积比单轮问答更接近业务流程。",
+      "application": "保留每日状态和人工审批记录，检查跨日错误传播。",
+      "technical_analysis": "作者称最强受测模型仅在20个模拟公司中的2个每天全部正确。",
+      "evidence_note": "已读取原始发布页正文。",
+      "caveats": "模拟环境及作者选取模型限制外推。",
+      "sources": [
+        {
+          "ref_id": "primary",
+          "title": "BackOfficeBench考查代理跨天处理文档任务",
+          "url": "https://www.llamaindex.ai/blog/introducing-backofficebench"
+        }
+      ]
+    },
+    {
+      "item_id": "cvpr2025-livos",
+      "type": "paper",
+      "editorial_section": "deep_dive",
+      "title": "CVPR 2025深读：LiVOS用门控线性匹配压缩视频记忆",
+      "paper_id": "CVPR2025:Liu_LiVOS_Light_Video_Object_Segmentation_with_Gated_Linear_Matching",
+      "conference": "CVPR",
+      "conference_year": 2025,
+      "analysis_date": "2026-12-19",
+      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_LiVOS_Light_Video_Object_Segmentation_with_Gated_Linear_Matching_CVPR_2025_paper.pdf",
+      "summary": "论文研究高分辨率视频分割中软最大注意力的记忆瓶颈，以固定大小循环状态进行线性匹配。",
+      "why_it_matters": "编辑判断：长视频处理可以降低记忆增长，但压缩状态可能丢失细节。",
+      "application": "在目标视频上对照显存、速度与J&F，尤其测试遮挡和长序列。",
+      "technical_analysis": "首帧给定掩码，编码历史帧的键和值，更新固定尺寸状态，用当前查询读取；数据相关门控制遗忘，并结合感知与对象记忆。表4在DAVIS 2017验证集上完整模型84.4 J&F，去门83.0，去对象记忆80.4，去感知记忆79.1。",
+      "evidence_note": "核对CVF正式论文全文，第3节方法、第4节实验及表3、4。",
+      "caveats": "作者实验依赖数据集和硬件；单一循环状态在长高分辨率视频上可能不足。",
+      "deep_dive": {
+        "authors": "Qin Liu, Jianfeng Wang, Zhengyuan Yang, Linjie Li, Kevin Lin, Marc Niethammer, Lijuan Wang",
+        "question": "如何减少视频对象分割匹配的时空开销，同时保留可选择的历史信息？",
+        "method": [
+          "由首帧掩码和图像提取键值特征。",
+          "将历史键值聚合为固定尺寸状态，通过数据相关门更新。",
+          "查询当前帧状态并融合感知与对象记忆，解码掩码。"
+        ],
+        "experiments": [
+          "表3比较1024p至4096p视频的显存、帧率和J&F；部分基线超显存，带估算标记的结果不能视为实测。",
+          "表4在YouTube-VOS和DAVIS训练、DAVIS 2017验证：完整84.4、无门83.0、无对象记忆80.4、无感知记忆79.1 J&F。"
+        ],
+        "limitations": "固定状态可能丢失长视频细节；作者指出长时高分辨率仍有改进空间。",
+        "reproduction": [
+          "固定作者代码和权重版本，按许可获取DAVIS与YouTube-VOS。",
+          "复现首帧掩码传播并记录J、F、显存与FPS。",
+          "逐项禁用门和两种记忆，固定硬件比较；再测高分辨率与遮挡。"
+        ],
+        "code_url": "https://github.com/uncbiag/LiVOS"
+      },
+      "sources": [
+        {
+          "title": "CVPR 2025正式论文",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_LiVOS_Light_Video_Object_Segmentation_with_Gated_Linear_Matching_CVPR_2025_paper.pdf"
+        },
+        {
+          "title": "作者代码",
+          "url": "https://github.com/uncbiag/LiVOS"
+        }
+      ]
+    },
+    {
+      "item_id": "github-teamlead-20261219",
+      "type": "github",
+      "editorial_section": "github_radar",
+      "radar_lane": "new",
+      "title": "新项目观察：Teamlead编排多个编码代理",
+      "published_at": "2026-12-19",
+      "published_at_precision": "observation-date",
+      "canonical_url": "https://github.com/LittleChenLiya/teamlead",
+      "summary": "CLI和MCP服务将目标拆为并行任务并汇总可恢复的执行报告。",
+      "why_it_matters": "编辑判断：统一记录有利于人工复核并行工作。",
+      "application": "在隔离仓库核查权限、任务恢复和产物记录。",
+      "technical_analysis": "仓库创建于2026-11-14T05:05:36Z，许可证 MIT。",
+      "evidence_note": "已核对仓库README与API；观测 2026-12-19T14:41:54.267Z",
+      "caveats": "无有效20至28小时基线，增长为null；项目声明未独立验证。",
+      "github_metrics": {
+        "stars": 74,
+        "observed_at": "2026-12-19T14:41:54.267Z",
+        "stars_delta": null,
+        "previous_observed_at": null,
+        "growth_percent": null
+      },
+      "sources": [
+        {
+          "title": "LittleChenLiya/teamlead",
+          "url": "https://github.com/LittleChenLiya/teamlead"
+        }
+      ]
+    },
+    {
+      "item_id": "github-gomagi-20261219",
+      "type": "github",
+      "editorial_section": "github_radar",
+      "radar_lane": "new",
+      "title": "新项目观察：Gomagi为Go项目做变异测试",
+      "published_at": "2026-12-19",
+      "published_at_precision": "observation-date",
+      "canonical_url": "https://github.com/nao1215/gomagi",
+      "summary": "Go变异测试工具，生成代码变异并检查测试能否发现变化。",
+      "why_it_matters": "编辑判断：可用于识别覆盖率高但断言薄弱的测试。",
+      "application": "在小型Go模块运行并审查存活变异，控制CI耗时。",
+      "technical_analysis": "仓库创建于2026-11-30T11:22:28Z，许可证 MIT。",
+      "evidence_note": "已核对仓库README与API；观测 2026-12-19T14:41:54.793Z",
+      "caveats": "无有效20至28小时基线，增长为null；项目声明未独立验证。",
+      "github_metrics": {
+        "stars": 15,
+        "observed_at": "2026-12-19T14:41:54.793Z",
+        "stars_delta": null,
+        "previous_observed_at": null,
+        "growth_percent": null
+      },
+      "sources": [
+        {
+          "title": "nao1215/gomagi",
+          "url": "https://github.com/nao1215/gomagi"
+        }
+      ]
+    }
+  ]
+}
