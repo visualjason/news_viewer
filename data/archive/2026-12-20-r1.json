@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0",
+  "issue_date": "2026-12-20",
+  "revision": 1,
+  "generated_at": "2026-12-20 11:15:00",
+  "window": {
+    "start": "2026-12-13 11:15:00",
+    "end": "2026-12-20 11:15:00",
+    "timezone": "Asia/Shanghai",
+    "lookback_days": 7
+  },
+  "briefing": {
+    "headline": "持续代理、音频决策与轻量视觉：12月20日 AI 日报",
+    "takeaway": "本期关注代理状态管理、可验证训练数据和推理部署。",
+    "actions": [
+      "验证代理恢复与权限隔离。",
+      "以真实负载测量延迟和质量。"
+    ]
+  },
+  "selection_notes": "按历史URL去重；社区文章标明作者报告。论文和项目观察单独列出。",
+  "source_coverage": [
+    {
+      "id": "arxiv-ai",
+      "status": "checked-partial",
+      "note": "检查公开页面；仅选有正文和日期证据的新增内容，动态目录覆盖有限。"
+    },
+    {
+      "id": "huggingface-blog",
+      "status": "checked-partial",
+      "note": "检查公开页面；仅选有正文和日期证据的新增内容，动态目录覆盖有限。"
+    },
+    {
+      "id": "independent-evaluations",
+      "status": "checked-partial",
+      "note": "检查公开页面；仅选有正文和日期证据的新增内容，动态目录覆盖有限。"
+    },
+    {
+      "id": "langchain",
+      "status": "checked-partial",
+      "note": "检查公开页面；仅选有正文和日期证据的新增内容，动态目录覆盖有限。"
+    },
+    {
+      "id": "llamaindex",
+      "status": "checked-partial",
+      "note": "检查公开页面；仅选有正文和日期证据的新增内容，动态目录覆盖有限。"
+    },
+    {
+      "id": "modelcontextprotocol",
+      "status": "checked-partial",
+      "note": "检查公开页面；仅选有正文和日期证据的新增内容，动态目录覆盖有限。"
+    },
+    {
+      "id": "openai-news",
+      "status": "checked-partial",
+      "note": "检查公开页面；仅选有正文和日期证据的新增内容，动态目录覆盖有限。"
+    },
+    {
+      "id": "mcp-registry-practice",
+      "status": "checked-partial",
+      "note": "检查公开页面；仅选有正文和日期证据的新增内容，动态目录覆盖有限。"
+    },
+    {
+      "id": "tinyfish-practice-discovery",
+      "status": "checked-partial",
+      "note": "检查公开页面；仅选有正文和日期证据的新增内容，动态目录覆盖有限。"
+    }
+  ],
+  "coverage_gaps": [
+    "独立评测与动态目录仅部分覆盖；未调用付费服务。",
+    "GitHub候选 561，查询 48，非全站排名，无有效日基线。"
+  ],
+  "items": [
+    {
+      "item_id": "persistent-20261220",
+      "type": "practice",
+      "title": "LangChain拆解持续运行代理的设计",
+      "published_at": "2026-12-19",
+      "canonical_url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "summary": "文章以定时任务、记忆和工具权限说明持续代理的构建方式。",
+      "why_it_matters": "编辑判断：长期任务需要明确身份和恢复机制。",
+      "application": "先为每个用户隔离状态，再测试定时任务重试。",
+      "evidence_note": "示例使用中间件为用户配置周期任务。",
+      "caveats": "架构示例尚不能证明生产环境的可靠性。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents"
+        }
+      ]
+    },
+    {
+      "item_id": "tazo-20261220",
+      "type": "open-source",
+      "title": "Tazo用音频选项评分判断语音轮次",
+      "published_at": "2026-12-18",
+      "canonical_url": "https://huggingface.co/blog/tazolabs/introducing-tazo-decision-v1-an-open-audio-decisio",
+      "summary": "团队发布基于Qwen2.5-Omni-7B的权重，模型对指定选项输出概率。",
+      "why_it_matters": "编辑判断：语音代理可把结束讲话和打断判断接入状态机。",
+      "application": "用真实口音和噪声样本校准阈值。",
+      "evidence_note": "作者提供模型卡入口，采用Apache-2.0许可。",
+      "caveats": "概率校准与延迟需在目标设备验证。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/tazolabs/introducing-tazo-decision-v1-an-open-audio-decisio"
+        }
+      ]
+    },
+    {
+      "item_id": "synthetic-20261220",
+      "type": "research",
+      "title": "合成代理训练数据的环境真实性影响迁移",
+      "published_at": "2026-12-18",
+      "canonical_url": "https://huggingface.co/blog/eveyuyi/what-makes-agentic-synthetic-data-effective",
+      "summary": "作者从场景构建可验证终端环境，采集教师轨迹并微调模型。",
+      "why_it_matters": "编辑判断：环境质量可能比简单扩充同源样本更值得优先投入。",
+      "application": "固定训练预算，对照不同真实场景占比并检查跨仓库效果。",
+      "evidence_note": "作者报告约800条轨迹使SWE-Bench Verified增加10个百分点。",
+      "caveats": "社区作者实验，结果依赖教师与代理框架。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/eveyuyi/what-makes-agentic-synthetic-data-effective"
+        }
+      ]
+    },
+    {
+      "item_id": "vllm-tuning-20261220",
+      "type": "practice",
+      "title": "自托管推理先测负载再调内核",
+      "published_at": "2026-12-18",
+      "canonical_url": "https://huggingface.co/blog/RightNowAI/self-host-vllm-then-optimize-kernels",
+      "summary": "RightNow AI介绍从托管服务基线到vLLM参数和专用内核的测量流程。",
+      "why_it_matters": "编辑判断：固定负载能避免把流量差异误判成优化收益。",
+      "application": "记录首token和逐token延迟，并按相同并发复测。",
+      "evidence_note": "文章描述服务商提供的调优步骤。",
+      "caveats": "商业服务介绍，性能需自行验证。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/RightNowAI/self-host-vllm-then-optimize-kernels"
+        }
+      ]
+    },
+    {
+      "item_id": "marketing-20261220",
+      "type": "product",
+      "title": "ChatGPT营销插件连接素材与研究工具",
+      "published_at": "2026-12-18",
+      "canonical_url": "https://openai.com/index/market-beyond-your-means/",
+      "summary": "OpenAI介绍营销插件可结合客户研究、品牌规范与既有活动制作简报。",
+      "why_it_matters": "编辑判断：统一上下文有助于减少素材交接。",
+      "application": "用脱敏品牌资料验证生成内容并安排人工审核。",
+      "evidence_note": "官方提供示例及合作工具列表。",
+      "caveats": "应用访问受设置和权限影响，示例不代表效果。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://openai.com/index/market-beyond-your-means/"
+        }
+      ]
+    },
+    {
+      "item_id": "memory-incident-20261220",
+      "type": "research",
+      "title": "代理记忆污染需要追踪来源与清理范围",
+      "published_at": "2026-12-18",
+      "canonical_url": "https://huggingface.co/blog/javadtaghia/the-poison-is-in-your-agents-memory-now-what-bench",
+      "summary": "社区团队用合成事件测试记忆污染后的响应，比较删除与来源追踪。",
+      "why_it_matters": "编辑判断：记忆衍生内容可能保留被删除来源的信息。",
+      "application": "在隔离环境注入测试记录，验证撤销后衍生内容是否仍可检索。",
+      "evidence_note": "作者报告1440个合成事件案例及144个良性对照。",
+      "caveats": "合成案例和特定信任策略不能代表全部系统。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/javadtaghia/the-poison-is-in-your-agents-memory-now-what-bench"
+        }
+      ]
+    },
+    {
+      "item_id": "cvpr2024-efficientsam",
+      "type": "paper",
+      "editorial_section": "deep_dive",
+      "paper_id": "CVPR2024:Xiong_EfficientSAM_Leveraged_Masked_Image_Pretraining",
+      "conference": "CVPR",
+      "conference_year": 2024,
+      "analysis_date": "2026-12-20",
+      "title": "历史论文专题 · CVPR 2024 EfficientSAM用特征重建训练轻量分割器",
+      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xiong_EfficientSAM_Leveraged_Masked_Image_Pretraining_for_Efficient_Segment_Anything_CVPR_2024_paper.pdf",
+      "summary": "Yunyang Xiong等用SAM编码特征作为掩码自编码器的重建目标，再微调轻量分割模型。",
+      "why_it_matters": "编辑判断：轻量编码器可降低交互分割部署成本。",
+      "application": "在边缘标注任务比较点提示质量与延迟。",
+      "technical_analysis": "先在ImageNet上以SAM特征监督掩码重建，丢弃预训练解码器，再在SA-1B上联合微调轻量编码器和SAM掩码解码器。",
+      "evidence_note": "正文第3至4节。表3在ADE20K、512×512、Mask2Former下，SAMI-S为48.8 mIoU，MAE-S为44.1。表4在COCO单点条件下EfficientSAM-S为50.0，原SAM为55.6。",
+      "caveats": "预训练使用SAM和SA-1B，数据与算力成本影响复现；单点精度仍有差距。",
+      "deep_dive": {
+        "authors": "Yunyang Xiong等",
+        "question": "如何保留提示分割能力并降低图像编码成本？",
+        "method": [
+          "冻结教师SAM提取特征。",
+          "用掩码重建教师特征训练轻量编码器。",
+          "在SA-1B上微调编码器与掩码解码器。"
+        ],
+        "experiments": [
+          "表3比较相同骨干下SAMI和MAE预训练的ADE20K结果。",
+          "表4比较COCO与LVIS的框和点提示，轻量模型仍落后原SAM。"
+        ],
+        "limitations": "依赖教师特征与训练数据，效果随提示形式变化。",
+        "reproduction": [
+          "固定作者权重和依赖，获取合法测试图像。",
+          "运行点和框提示示例，记录延迟与掩码质量。",
+          "训练复现需ImageNet、SA-1B及足够GPU，分开核对预训练和微调。"
+        ],
+        "code_url": "https://github.com/yformer/EfficientSAM"
+      },
+      "sources": [
+        {
+          "title": "CVPR论文全文",
+          "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xiong_EfficientSAM_Leveraged_Masked_Image_Pretraining_for_Efficient_Segment_Anything_CVPR_2024_paper.pdf"
+        },
+        {
+          "title": "作者代码",
+          "url": "https://github.com/yformer/EfficientSAM"
+        }
+      ]
+    },
+    {
+      "item_id": "github-blip-20261220",
+      "type": "github",
+      "editorial_section": "github_radar",
+      "radar_lane": "new",
+      "title": "新项目观察：Blip提供Rust网络测速命令行",
+      "published_at": "2026-12-20",
+      "published_at_precision": "observation-date",
+      "canonical_url": "https://github.com/picogeeks/blip",
+      "summary": "项目提供终端界面和命令行网络测速工具。",
+      "why_it_matters": "编辑判断：可减少相关日常开发工作的切换成本。",
+      "application": "在相同网络环境重复测试并记录波动。",
+      "technical_analysis": "创建时间 2026-12-02T23:22:33Z，许可证 MIT。",
+      "evidence_note": "仓库README与API观测 2026-12-20T03:10:31.898Z",
+      "caveats": "没有有效日基线，增长未知；功能未独立运行验证。",
+      "github_metrics": {
+        "stars": 281,
+        "observed_at": "2026-12-20T03:10:31.898Z",
+        "stars_delta": null,
+        "previous_observed_at": null,
+        "growth_percent": null
+      },
+      "sources": [
+        {
+          "title": "picogeeks/blip",
+          "url": "https://github.com/picogeeks/blip"
+        }
+      ]
+    },
+    {
+      "item_id": "github-cove-20261220",
+      "type": "github",
+      "editorial_section": "github_radar",
+      "radar_lane": "new",
+      "title": "新项目观察：Cove用Git工作树管理并行编码代理",
+      "published_at": "2026-12-20",
+      "published_at_precision": "observation-date",
+      "canonical_url": "https://github.com/murongg/cove",
+      "summary": "桌面工作区将多个代理放在独立工作树中，并提供移动端同步。",
+      "why_it_matters": "编辑判断：可减少相关日常开发工作的切换成本。",
+      "application": "先在测试仓库检查工作树隔离与权限设置。",
+      "technical_analysis": "创建时间 2026-12-04T15:19:27Z，许可证 MIT。",
+      "evidence_note": "仓库README与API观测 2026-12-20T03:10:33.717Z",
+      "caveats": "没有有效日基线，增长未知；功能未独立运行验证。",
+      "github_metrics": {
+        "stars": 104,
+        "observed_at": "2026-12-20T03:10:33.717Z",
+        "stars_delta": null,
+        "previous_observed_at": null,
+        "growth_percent": null
+      },
+      "sources": [
+        {
+          "title": "murongg/cove",
+          "url": "https://github.com/murongg/cove"
+        }
+      ]
+    }
+  ]
+}
