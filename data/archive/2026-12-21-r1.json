@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "issue_date": "2026-12-21",
+  "revision": 1,
+  "generated_at": "2026-12-21 08:05:00",
+  "window": {
+    "start": "2026-12-14 08:05:00",
+    "end": "2026-12-21 08:05:00",
+    "timezone": "Asia/Shanghai",
+    "lookback_days": 7
+  },
+  "briefing": {
+    "headline": "评测对照与三维重建：12月21日 AI 日报",
+    "takeaway": "本期关注模型实验的对照设计和视觉重建的部署成本。",
+    "actions": [
+      "为实验保留随机对照。",
+      "记录重建精度、显存和延迟。"
+    ]
+  },
+  "selection_notes": "历史链接去重；社区文章结果由作者报告。论文为历史专题。",
+  "source_coverage": [
+    {
+      "id": "arxiv-ai",
+      "status": "checked-partial",
+      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+    },
+    {
+      "id": "huggingface-blog",
+      "status": "checked-partial",
+      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+    },
+    {
+      "id": "independent-evaluations",
+      "status": "checked-partial",
+      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+    },
+    {
+      "id": "langchain",
+      "status": "checked-partial",
+      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+    },
+    {
+      "id": "llamaindex",
+      "status": "checked-partial",
+      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+    },
+    {
+      "id": "modelcontextprotocol",
+      "status": "checked-partial",
+      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+    },
+    {
+      "id": "openai-news",
+      "status": "checked-partial",
+      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+    },
+    {
+      "id": "mcp-registry-practice",
+      "status": "checked-partial",
+      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+    },
+    {
+      "id": "tinyfish-practice-discovery",
+      "status": "checked-partial",
+      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+    }
+  ],
+  "coverage_gaps": [
+    "独立评测、动态目录及实践来源仅部分覆盖。",
+    "GitHub候选 555，查询 48，未选取缺少新增价值的项目；无有效日基线。"
+  ],
+  "items": [
+    {
+      "item_id": "engram-20261221",
+      "type": "research",
+      "title": "Qwen4跨词表实验用打乱地址检验增益",
+      "published_at": "2026-12-19",
+      "canonical_url": "https://huggingface.co/blog/Vardaan97/qwen4-reads-deepseek-engram",
+      "summary": "社区作者将DeepSeek的词表索引与Qwen4并行计算，训练读取模块。",
+      "why_it_matters": "编辑判断：打乱索引对照能检验增益是否来自所声称的信息。",
+      "application": "复现实验时保留随机索引和仅Qwen训练两组对照。",
+      "evidence_note": "作者报告第一阶段真实索引与打乱索引的困惑度降幅接近。",
+      "caveats": "后续确认实验只在特定配置中观察到小幅差异。",
+      "sources": [
+        {
+          "title": "社区原文",
+          "url": "https://huggingface.co/blog/Vardaan97/qwen4-reads-deepseek-engram"
+        }
+      ]
+    },
+    {
+      "item_id": "pybot-20261221",
+      "type": "research",
+      "title": "用源码聊天机器人检查可解释性评测",
+      "published_at": "2026-12-19",
+      "canonical_url": "https://huggingface.co/blog/ambi-smiles/mechanistic-interpretability-of-a-chatbot-that-is",
+      "summary": "作者重放Python聊天机器人多个版本，以固定问题集检查规则和评分。",
+      "why_it_matters": "编辑判断：透明程序可用来检查评测指标是否主要奖励回答率。",
+      "application": "分别统计拒答率与已回答问题的质量。",
+      "evidence_note": "作者重放402个提交，使用1000道题并预先记录25项预测。",
+      "caveats": "评分依赖模型裁判，结果来自该特定程序。",
+      "sources": [
+        {
+          "title": "社区原文",
+          "url": "https://huggingface.co/blog/ambi-smiles/mechanistic-interpretability-of-a-chatbot-that-is"
+        }
+      ]
+    },
+    {
+      "item_id": "sian-20261221",
+      "type": "open-source",
+      "title": "SIAN探索桌面视觉的局部更新缓存",
+      "published_at": "2026-12-19",
+      "canonical_url": "https://huggingface.co/blog/OSAILABS/simple-image-attention-network",
+      "summary": "社区作者介绍用于桌面视觉的轻量编码器和Rust运行时，利用变化区域缓存。",
+      "why_it_matters": "编辑判断：界面变化稀疏时可以尝试减少重复视觉计算。",
+      "application": "在不同主题和滚动场景比较缓存命中率与定位质量。",
+      "evidence_note": "作者提供代码与权重链接并报告CPU测量。",
+      "caveats": "性能来自作者环境，缓存正确性需按实际界面验证。",
+      "sources": [
+        {
+          "title": "社区原文",
+          "url": "https://huggingface.co/blog/OSAILABS/simple-image-attention-network"
+        }
+      ]
+    },
+    {
+      "item_id": "cvpr2025-fast3r",
+      "type": "paper",
+      "editorial_section": "deep_dive",
+      "paper_id": "arxiv:2501.13928",
+      "conference": "CVPR",
+      "conference_year": 2025,
+      "analysis_date": "2026-12-21",
+      "title": "历史论文专题 · Fast3R并行重建多视角场景",
+      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_Fast3R_Towards_3D_Reconstruction_of_1000_Images_in_One_Forward_CVPR_2025_paper.pdf",
+      "summary": "Jianing Yang等提出多视角Transformer，直接预测各图像像素的三维位置。",
+      "why_it_matters": "编辑判断：可减少逐对匹配和全局优化的成本。",
+      "application": "在场景扫描中比较精度、显存与运行时间。",
+      "technical_analysis": "编码各视角图像，使用全局融合解码器交换特征，预测局部和全局点图，再将局部点图对齐至全局坐标。",
+      "evidence_note": "表2在单张A100、512×384输入下比较32视角耗时，Fast3R为0.509秒，DUSt3R为129秒。表5在7-Scenes比较局部对齐与直接全局点图，精度误差分别为2.84与4.81。",
+      "caveats": "多视角注意力仍消耗显存；作者仓库已归档，复现需固定依赖。",
+      "deep_dive": {
+        "authors": "Jianing Yang、Alexander Sax、Kevin J. Liang等",
+        "question": "如何减少多视角逐对重建和全局对齐的成本？",
+        "method": [
+          "编码各视角并融合特征。",
+          "预测局部及全局点图。",
+          "用ICP将局部点图对齐至全局。"
+        ],
+        "experiments": [
+          "表2比较A100上不同视角数的时间和峰值显存。",
+          "表5比较直接全局预测与局部点图对齐，7-Scenes局部对齐误差更低。"
+        ],
+        "limitations": "输入视角数量和分辨率影响显存，场景精度需独立验证。",
+        "reproduction": [
+          "固定作者仓库版本和CUDA依赖，下载权重。",
+          "先运行少量图像推理，逐步增加视角。",
+          "按相同分辨率和硬件测量时间、显存与重建误差。"
+        ],
+        "code_url": "https://github.com/facebookresearch/fast3r"
+      },
+      "sources": [
+        {
+          "title": "CVPR 2025论文",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_Fast3R_Towards_3D_Reconstruction_of_1000_Images_in_One_Forward_CVPR_2025_paper.pdf"
+        },
+        {
+          "title": "作者仓库",
+          "url": "https://github.com/facebookresearch/fast3r"
+        }
+      ]
+    }
+  ]
+}

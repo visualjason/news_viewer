@@ -1,5 +1,12 @@
 [
   {
+    "issue_date": "2026-12-21",
+    "revision": 1,
+    "title": "评测对照与三维重建：12月21日 AI 日报",
+    "item_count": 4,
+    "path": "data/archive/2026-12-21-r1.json"
+  },
+  {
     "issue_date": "2026-12-20",
     "revision": 1,
     "title": "持续代理、音频决策与轻量视觉：12月20日 AI 日报",
