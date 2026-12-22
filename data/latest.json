@@ -1,173 +1,221 @@
 {
   "schema_version": "1.0",
-  "issue_date": "2026-12-21",
+  "issue_date": "2026-12-22",
   "revision": 1,
-  "generated_at": "2026-12-21 08:05:00",
+  "generated_at": "2026-12-22 08:30:00",
   "window": {
-    "start": "2026-12-14 08:05:00",
-    "end": "2026-12-21 08:05:00",
+    "start": "2026-12-15 08:30:00",
+    "end": "2026-12-22 08:30:00",
     "timezone": "Asia/Shanghai",
     "lookback_days": 7
   },
   "briefing": {
-    "headline": "评测对照与三维重建：12月21日 AI 日报",
-    "takeaway": "本期关注模型实验的对照设计和视觉重建的部署成本。",
+    "headline": "科研与机器人代理：12月22日 AI 日报",
+    "takeaway": "关注世界生成、机器人仿真和跨域检测。",
     "actions": [
-      "为实验保留随机对照。",
-      "记录重建精度、显存和延迟。"
+      "验证仿真与实体接口。",
+      "保留训练评测对照。"
     ]
   },
-  "selection_notes": "历史链接去重；社区文章结果由作者报告。论文为历史专题。",
+  "selection_notes": "按历史URL去重，社区实验标明来源，论文独立列出。",
   "source_coverage": [
     {
       "id": "arxiv-ai",
       "status": "checked-partial",
-      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+      "note": "公开页面覆盖有限，未核实内容不入选。"
     },
     {
       "id": "huggingface-blog",
       "status": "checked-partial",
-      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+      "note": "公开页面覆盖有限，未核实内容不入选。"
     },
     {
       "id": "independent-evaluations",
       "status": "checked-partial",
-      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+      "note": "公开页面覆盖有限，未核实内容不入选。"
     },
     {
       "id": "langchain",
       "status": "checked-partial",
-      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+      "note": "公开页面覆盖有限，未核实内容不入选。"
     },
     {
       "id": "llamaindex",
       "status": "checked-partial",
-      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+      "note": "公开页面覆盖有限，未核实内容不入选。"
     },
     {
       "id": "modelcontextprotocol",
       "status": "checked-partial",
-      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+      "note": "公开页面覆盖有限，未核实内容不入选。"
     },
     {
       "id": "openai-news",
       "status": "checked-partial",
-      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+      "note": "公开页面覆盖有限，未核实内容不入选。"
     },
     {
       "id": "mcp-registry-practice",
       "status": "checked-partial",
-      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+      "note": "公开页面覆盖有限，未核实内容不入选。"
     },
     {
       "id": "tinyfish-practice-discovery",
       "status": "checked-partial",
-      "note": "检查公开页面及近期列表，动态内容覆盖有限。"
+      "note": "公开页面覆盖有限，未核实内容不入选。"
     }
   ],
   "coverage_gaps": [
-    "独立评测、动态目录及实践来源仅部分覆盖。",
-    "GitHub候选 555，查询 48，未选取缺少新增价值的项目；无有效日基线。"
+    "动态目录及独立评测渠道仅部分覆盖。",
+    "GitHub候选 557，查询 48，无有效日基线。"
   ],
   "items": [
     {
-      "item_id": "engram-20261221",
-      "type": "research",
-      "title": "Qwen4跨词表实验用打乱地址检验增益",
-      "published_at": "2026-12-19",
-      "canonical_url": "https://huggingface.co/blog/Vardaan97/qwen4-reads-deepseek-engram",
-      "summary": "社区作者将DeepSeek的词表索引与Qwen4并行计算，训练读取模块。",
-      "why_it_matters": "编辑判断：打乱索引对照能检验增益是否来自所声称的信息。",
-      "application": "复现实验时保留随机索引和仅Qwen训练两组对照。",
-      "evidence_note": "作者报告第一阶段真实索引与打乱索引的困惑度降幅接近。",
-      "caveats": "后续确认实验只在特定配置中观察到小幅差异。",
+      "item_id": "ada-20261222",
+      "type": "product",
+      "title": "OpenAI Voyager向少量团队开放GPT-Ada",
+      "published_at": "2026-12-21",
+      "canonical_url": "https://openai.com/index/next-generation-game-development/",
+      "summary": "OpenAI展示GPT-Ada生成可编辑3D世界的游戏开发案例。",
+      "why_it_matters": "编辑判断：可编辑资产有利于将生成结果纳入制作流程。",
+      "application": "用自有素材验证编辑能力和导出格式。",
+      "evidence_note": "官方展示动画转游戏及虚幻引擎案例。",
+      "caveats": "面向选定合作方，案例性能未经独立验证。",
       "sources": [
         {
-          "title": "社区原文",
-          "url": "https://huggingface.co/blog/Vardaan97/qwen4-reads-deepseek-engram"
+          "title": "原文",
+          "url": "https://openai.com/index/next-generation-game-development/"
         }
       ]
     },
     {
-      "item_id": "pybot-20261221",
+      "item_id": "physics-20261222",
       "type": "research",
-      "title": "用源码聊天机器人检查可解释性评测",
-      "published_at": "2026-12-19",
-      "canonical_url": "https://huggingface.co/blog/ambi-smiles/mechanistic-interpretability-of-a-chatbot-that-is",
-      "summary": "作者重放Python聊天机器人多个版本，以固定问题集检查规则和评分。",
-      "why_it_matters": "编辑判断：透明程序可用来检查评测指标是否主要奖励回答率。",
-      "application": "分别统计拒答率与已回答问题的质量。",
-      "evidence_note": "作者重放402个提交，使用1000道题并预先记录25项预测。",
-      "caveats": "评分依赖模型裁判，结果来自该特定程序。",
+      "title": "GPT-Ada参与两项物理研究预印本",
+      "published_at": "2026-12-21",
+      "canonical_url": "https://openai.com/index/gpt-ada-physics/",
+      "summary": "OpenAI介绍研究者利用GPT-Ada辅助宇宙学建模与粒子模拟的两项工作。",
+      "why_it_matters": "编辑判断：研究过程需要专家检查推导和假设。",
+      "application": "阅读链接的预印本并核对推导与数值条件。",
+      "evidence_note": "公告链接两篇预印本。",
+      "caveats": "预印本结论仍需同行检验，模型贡献由作者描述。",
       "sources": [
         {
-          "title": "社区原文",
-          "url": "https://huggingface.co/blog/ambi-smiles/mechanistic-interpretability-of-a-chatbot-that-is"
+          "title": "原文",
+          "url": "https://openai.com/index/gpt-ada-physics/"
         }
       ]
     },
     {
-      "item_id": "sian-20261221",
+      "item_id": "microduck-20261222",
+      "type": "practice",
+      "title": "NVIDIA把Microduck控制接入仿真与边缘设备",
+      "published_at": "2026-12-21",
+      "canonical_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": "教程使用同一原生接口连接Isaac Sim和实体Microduck，并结合视觉代理。",
+      "why_it_matters": "编辑判断：共享接口便于先在仿真验证动作。",
+      "application": "先限制运动范围，在仿真中验证传感器和指令。",
+      "evidence_note": "NVIDIA示例使用Jetson Orin Nano。",
+      "caveats": "教程示例的真实环境表现仍需实测。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        }
+      ]
+    },
+    {
+      "item_id": "swift-20261222",
       "type": "open-source",
-      "title": "SIAN探索桌面视觉的局部更新缓存",
-      "published_at": "2026-12-19",
-      "canonical_url": "https://huggingface.co/blog/OSAILABS/simple-image-attention-network",
-      "summary": "社区作者介绍用于桌面视觉的轻量编码器和Rust运行时，利用变化区域缓存。",
-      "why_it_matters": "编辑判断：界面变化稀疏时可以尝试减少重复视觉计算。",
-      "application": "在不同主题和滚动场景比较缓存命中率与定位质量。",
-      "evidence_note": "作者提供代码与权重链接并报告CPU测量。",
-      "caveats": "性能来自作者环境，缓存正确性需按实际界面验证。",
+      "title": "MS-SWIFT 5.0介绍训练工作台与代理训练",
+      "published_at": "2026-12-21",
+      "canonical_url": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
+      "summary": "作者介绍训练方法、硬件支持和TrainBench工作台。",
+      "why_it_matters": "编辑判断：统一训练入口可减少实验配置切换。",
+      "application": "固定版本，以小样本核对训练配置与输出。",
+      "evidence_note": "文章提供工作流和训练功能说明。",
+      "caveats": "社区文章，性能与兼容性依赖具体硬件。",
       "sources": [
         {
-          "title": "社区原文",
-          "url": "https://huggingface.co/blog/OSAILABS/simple-image-attention-network"
+          "title": "原文",
+          "url": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age"
         }
       ]
     },
     {
-      "item_id": "cvpr2025-fast3r",
+      "item_id": "swarm-20261222",
+      "type": "research",
+      "title": "小模型协作训练在工坊任务中提高完成率",
+      "published_at": "2026-12-21",
+      "canonical_url": "https://huggingface.co/blog/anakin87/qwen-craft-crew",
+      "summary": "社区实验用GRPO训练多个代理协作完成资源制作任务。",
+      "why_it_matters": "编辑判断：简单环境可以测量协作奖励设计。",
+      "application": "对比单代理与多代理并控制总计算预算。",
+      "evidence_note": "作者报告其Qwen3 4B实验完成率由36%升至78%。",
+      "caveats": "结果来自特定模拟任务。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/anakin87/qwen-craft-crew"
+        }
+      ]
+    },
+    {
+      "item_id": "local-20261222",
+      "type": "practice",
+      "title": "本地推理调优先检查显存与批处理",
+      "published_at": "2026-12-21",
+      "canonical_url": "https://huggingface.co/blog/RightNowAI/make-a-local-llm-run-faster",
+      "summary": "文章介绍量化、缓存、批量和推测解码的调优顺序。",
+      "why_it_matters": "编辑判断：固定负载有助于识别瓶颈。",
+      "application": "记录首token时间和吞吐，逐项调整参数。",
+      "evidence_note": "服务商提供RTX 4090等场景的说明。",
+      "caveats": "商业作者建议需在目标模型和设备验证。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/RightNowAI/make-a-local-llm-run-faster"
+        }
+      ]
+    },
+    {
+      "item_id": "cvpr2025-dino-teacher",
       "type": "paper",
       "editorial_section": "deep_dive",
-      "paper_id": "arxiv:2501.13928",
+      "paper_id": "CVPR2025:Lavoie_Large_Self-Supervised_Models_Bridge_the_Gap",
       "conference": "CVPR",
       "conference_year": 2025,
-      "analysis_date": "2026-12-21",
-      "title": "历史论文专题 · Fast3R并行重建多视角场景",
-      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_Fast3R_Towards_3D_Reconstruction_of_1000_Images_in_One_Forward_CVPR_2025_paper.pdf",
-      "summary": "Jianing Yang等提出多视角Transformer，直接预测各图像像素的三维位置。",
-      "why_it_matters": "编辑判断：可减少逐对匹配和全局优化的成本。",
-      "application": "在场景扫描中比较精度、显存与运行时间。",
-      "technical_analysis": "编码各视角图像，使用全局融合解码器交换特征，预测局部和全局点图，再将局部点图对齐至全局坐标。",
-      "evidence_note": "表2在单张A100、512×384输入下比较32视角耗时，Fast3R为0.509秒，DUSt3R为129秒。表5在7-Scenes比较局部对齐与直接全局点图，精度误差分别为2.84与4.81。",
-      "caveats": "多视角注意力仍消耗显存；作者仓库已归档，复现需固定依赖。",
+      "analysis_date": "2026-12-22",
+      "title": "历史论文专题 · DINO Teacher适应跨域检测",
+      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Lavoie_Large_Self-Supervised_Models_Bridge_the_Gap_in_Domain_Adaptive_Object_CVPR_2025_paper.pdf",
+      "summary": "研究利用冻结的DINOv2编码器生成伪标签并对齐学生特征。",
+      "why_it_matters": "编辑判断：可减少新场景目标标注需求。",
+      "application": "在合规的源域与目标域图像上验证检测性能。",
+      "technical_analysis": "在源域训练冻结编码器上的检测头，用其为目标域生成伪标签，同时约束学生的图像块特征接近教师特征。",
+      "evidence_note": "第4.4节表4在Cityscapes到BDD100k设置下消融教师与特征对齐组件。",
+      "caveats": "依赖预训练特征质量及目标域分布，伪标签可能含误差。",
       "deep_dive": {
-        "authors": "Jianing Yang、Alexander Sax、Kevin J. Liang等",
-        "question": "如何减少多视角逐对重建和全局对齐的成本？",
+        "authors": "Lavoie等",
+        "question": "如何将有标注源域的检测器迁移到无标注目标域？",
         "method": [
-          "编码各视角并融合特征。",
-          "预测局部及全局点图。",
-          "用ICP将局部点图对齐至全局。"
+          "冻结DINOv2并训练检测头。",
+          "生成目标域伪标签。",
+          "联合训练学生检测器与特征对齐损失。"
         ],
         "experiments": [
-          "表2比较A100上不同视角数的时间和峰值显存。",
-          "表5比较直接全局预测与局部点图对齐，7-Scenes局部对齐误差更低。"
+          "表4比较Cityscapes到BDD100k的组件组合，检验伪标签和特征对齐贡献。"
         ],
-        "limitations": "输入视角数量和分辨率影响显存，场景精度需独立验证。",
+        "limitations": "目标域偏移和类别覆盖会影响伪标签质量。",
         "reproduction": [
-          "固定作者仓库版本和CUDA依赖，下载权重。",
-          "先运行少量图像推理，逐步增加视角。",
-          "按相同分辨率和硬件测量时间、显存与重建误差。"
-        ],
-        "code_url": "https://github.com/facebookresearch/fast3r"
+          "准备有标注源域与无标注目标域。",
+          "固定DINOv2权重，训练检测头。",
+          "分别启用伪标签与对齐损失，比较目标域检测指标。"
+        ]
       },
       "sources": [
         {
           "title": "CVPR 2025论文",
-          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_Fast3R_Towards_3D_Reconstruction_of_1000_Images_in_One_Forward_CVPR_2025_paper.pdf"
-        },
-        {
-          "title": "作者仓库",
-          "url": "https://github.com/facebookresearch/fast3r"
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Lavoie_Large_Self-Supervised_Models_Bridge_the_Gap_in_Domain_Adaptive_Object_CVPR_2025_paper.pdf"
         }
       ]
     }
