@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0",
+  "issue_date": "2026-12-23",
+  "revision": 1,
+  "generated_at": "2026-12-23 08:01:00",
+  "window": {
+    "start": "2026-12-16 08:01:00",
+    "end": "2026-12-23 08:01:00",
+    "timezone": "Asia/Shanghai",
+    "lookback_days": 7
+  },
+  "briefing": {
+    "headline": "金融分析与机器人数据：12月23日 AI 日报",
+    "takeaway": "关注金融文档、机器人数据和视频理解。",
+    "actions": [
+      "核对金融文档引用与指标口径。",
+      "用固定样本评估机器人数据读取与视频理解。"
+    ]
+  },
+  "selection_notes": "新闻按滚动七天及历史 URL 去重；论文和 GitHub 项目独立列出。GitHub 查询 48/554 个候选，无法代表全站排名。",
+  "source_coverage": [
+    {
+      "id": "arxiv-ai",
+      "status": "checked-partial",
+      "note": "公开页面覆盖有限，未核实内容不入选。"
+    },
+    {
+      "id": "huggingface-blog",
+      "status": "checked-partial",
+      "note": "公开页面覆盖有限，未核实内容不入选。"
+    },
+    {
+      "id": "independent-evaluations",
+      "status": "checked-partial",
+      "note": "公开页面覆盖有限，未核实内容不入选。"
+    },
+    {
+      "id": "langchain",
+      "status": "checked-partial",
+      "note": "公开页面覆盖有限，未核实内容不入选。"
+    },
+    {
+      "id": "llamaindex",
+      "status": "checked-partial",
+      "note": "公开页面覆盖有限，未核实内容不入选。"
+    },
+    {
+      "id": "modelcontextprotocol",
+      "status": "checked-partial",
+      "note": "公开页面覆盖有限，未核实内容不入选。"
+    },
+    {
+      "id": "openai-news",
+      "status": "checked-partial",
+      "note": "公开页面覆盖有限，未核实内容不入选。"
+    },
+    {
+      "id": "mcp-registry-practice",
+      "status": "checked-partial",
+      "note": "公开页面覆盖有限，未核实内容不入选。"
+    },
+    {
+      "id": "tinyfish-practice-discovery",
+      "status": "checked-partial",
+      "note": "公开页面覆盖有限，未核实内容不入选。"
+    }
+  ],
+  "coverage_gaps": [
+    "独立评测渠道与实践发现覆盖有限，未核实的内容未入选。",
+    "GitHub 新项目缺少有效日增长基线。"
+  ],
+  "items": [
+    {
+      "item_id": "finance-20261223",
+      "type": "product",
+      "title": "GPT-6.3 Astra更新金融分析工具",
+      "published_at": "2026-12-22",
+      "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "summary": "OpenAI介绍金融服务产品使用Astra处理金融搜索与文档分析。",
+      "why_it_matters": "编辑判断：财务分析需要区分并购带来的增长与有机增长。",
+      "application": "用带引用的财报验证指标口径。",
+      "evidence_note": "发布方展示金融文档分析示例。",
+      "caveats": "效果由厂商描述，需人工复核。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+        }
+      ]
+    },
+    {
+      "item_id": "lerobot-20261223",
+      "type": "open-source",
+      "title": "LeRobot按片段流式读取大型机器人数据",
+      "published_at": "2026-12-22",
+      "canonical_url": "https://huggingface.co/blog/lerobot/streaming-dataloader",
+      "summary": "加载器按片段读取压缩视频并在有限内存池混合样本。",
+      "why_it_matters": "编辑判断：避免全量下载有助于扩展机器人训练。",
+      "application": "固定数据版本并检查每轮样本覆盖和吞吐。",
+      "evidence_note": "作者介绍视频索引、预取和采样策略。",
+      "caveats": "吞吐依赖网络和解码能力，采样并非全局均匀打乱。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/lerobot/streaming-dataloader"
+        }
+      ]
+    },
+    {
+      "item_id": "guard-20261223",
+      "type": "research",
+      "title": "IntuitionGuard从代理轨迹预测风险",
+      "published_at": "2026-12-22",
+      "canonical_url": "https://huggingface.co/blog/lucifertrj/welcome-intuitionguard-guardian-model-for-ai-agent",
+      "summary": "社区作者介绍3B和8B模型，对完整代理轨迹输出风险分数。",
+      "why_it_matters": "编辑判断：跨步骤风险需要结合工具输入输出判断。",
+      "application": "用人工标注轨迹校准阈值并保留人工审批。",
+      "evidence_note": "作者使用6000条轨迹训练并报告去重方法。",
+      "caveats": "评分受训练分布及长轨迹截断影响。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/lucifertrj/welcome-intuitionguard-guardian-model-for-ai-agent"
+        }
+      ]
+    },
+    {
+      "item_id": "winograd-20261223",
+      "type": "research",
+      "title": "六语言实验检查语法能否消解指代",
+      "published_at": "2026-12-22",
+      "canonical_url": "https://huggingface.co/blog/prabhatkr/ambiguity-agreement-and-roles",
+      "summary": "作者在六种语言的Winograd题集上研究语法线索，并测试代码操作数角色。",
+      "why_it_matters": "编辑判断：明确任务中的角色有助于发现提示歧义。",
+      "application": "对指代含糊的需求添加角色与输入输出示例。",
+      "evidence_note": "作者使用273道Winograd题。",
+      "caveats": "题集可能存在偏差，不能直接推断真实代理表现。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/prabhatkr/ambiguity-agreement-and-roles"
+        }
+      ]
+    },
+    {
+      "item_id": "cvpr2025-vista",
+      "type": "paper",
+      "editorial_section": "deep_dive",
+      "paper_id": "CVPR2025:Ren_VISTA",
+      "conference": "CVPR",
+      "conference_year": 2025,
+      "analysis_date": "2026-12-23",
+      "title": "历史论文专题 · VISTA合成长视频指令数据",
+      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Ren_VISTA_Enhancing_Long-Duration_and_High-Resolution_Video_Understanding_by_Video_Spatiotemporal_CVPR_2025_paper.pdf",
+      "summary": "VISTA从已有视频字幕合成时空增强指令数据，构建约40万条样本，并提出高分辨率视频评测集。",
+      "why_it_matters": "编辑判断：数据增强可补充长视频训练样本。",
+      "application": "在目标视频上验证长时定位与细节问答。",
+      "technical_analysis": "从Panda-70M等视频字幕抽取同源片段，拼接长序列或排列高分辨率网格，再据字幕生成时序问答。用合成数据微调视频多模态模型。",
+      "evidence_note": "表2中VideoLLaVA在无字幕Video-MME平均分由39.5升至43.7；表4固定训练样本数，用等量VideoChat2-IT替换被移除子集，VISTA-Mantis的HRVideoBench由51.0降至44.5（移除全部增强）。",
+      "caveats": "作者报告的结果依赖训练数据与评测设置；VideoLLaVA还混入30万短视频样本。合成视频不能覆盖真实长程因果关系，需在目标领域复测。",
+      "deep_dive": {
+        "authors": "Weiming Ren、Huan Yang、Jie Min、Cong Wei、Wenhu Chen",
+        "question": "如何在缺少长时、高分辨率标注时改善视频理解？",
+        "method": [
+          "选取同源短片及字幕，按时间拼接或空间排列。",
+          "根据字幕生成事件关系、定位等问答，构建VISTA-400K。",
+          "微调VideoLLaVA、Mantis-Idefics2和LongVA并分别评测。"
+        ],
+        "experiments": [
+          "表2比较微调前后同一模型。VideoLLaVA使用8帧，Mantis使用24帧，LongVA使用64帧，跨模型分数不能视为同预算比较。",
+          "表4在Mantis-Idefics2上用等量VideoChat2-IT样本替换各子集。移除空间NIAH后HRVideoBench为47.5，完整数据为51.0。"
+        ],
+        "limitations": "依赖原始字幕质量及合成方式；HRVideoBench只有200道选择题，覆盖有限。",
+        "reproduction": [
+          "核对原始视频与字幕的使用许可，准备数据及模型权重。",
+          "按第2节生成拼接、网格及问答，固定样本数和帧预算。",
+          "按第4.1节设置微调，对照原模型及等量替换消融。",
+          "分别在Video-MME和HRVideoBench评测，记录帧数与分辨率。"
+        ]
+      },
+      "sources": [
+        {
+          "title": "CVPR论文",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Ren_VISTA_Enhancing_Long-Duration_and_High-Resolution_Video_Understanding_by_Video_Spatiotemporal_CVPR_2025_paper.pdf"
+        }
+      ]
+    },
+    {
+      "item_id": "github-R_kgDOWTCaZA",
+      "type": "github",
+      "editorial_section": "github_radar",
+      "title": "Rustyard汇总Rust应用的安装入口",
+      "canonical_url": "https://github.com/rustyardorg/rustyard",
+      "summary": "开发者可搜索 Rust 应用替代品，查看功能差异并安装。",
+      "why_it_matters": "编辑判断：统一入口有助于比较工具的替代成本。",
+      "application": "先在测试环境核对包来源和校验值。",
+      "evidence_note": "GitHub API 与仓库 README；MIT 许可证。新项目观察。",
+      "caveats": "未独立实测；无有效日增量基线，不能判断飙升。",
+      "github_metrics": {
+        "stars": 1199,
+        "observed_at": "2026-12-22T23:57:44.379Z",
+        "stars_delta": null,
+        "previous_observed_at": null
+      },
+      "sources": [
+        {
+          "title": "仓库 README",
+          "url": "https://github.com/rustyardorg/rustyard"
+        }
+      ]
+    },
+    {
+      "item_id": "github-R_kgDOWATNIA",
+      "type": "github",
+      "editorial_section": "github_radar",
+      "title": "Kajo在终端旁显示Git与JSON视图",
+      "canonical_url": "https://github.com/yairfalse/kajo",
+      "summary": "Kajo 为 macOS 和 Linux 提供本地终端，可在旁侧展示 Git 图和 JSON。",
+      "why_it_matters": "编辑判断：终端输出可视化有助于检查代理生成的结构化结果。",
+      "application": "用无敏感数据的 JSON 和测试仓库试用。",
+      "evidence_note": "GitHub API 与仓库 README；MIT 许可证。新项目观察。",
+      "caveats": "未独立实测；无有效日增量基线，不能判断飙升。",
+      "github_metrics": {
+        "stars": 10,
+        "observed_at": "2026-12-22T23:57:47.005Z",
+        "stars_delta": null,
+        "previous_observed_at": null
+      },
+      "sources": [
+        {
+          "title": "仓库 README",
+          "url": "https://github.com/yairfalse/kajo"
+        }
+      ]
+    }
+  ]
+}
