@@ -1,235 +1,252 @@
 {
   "schema_version": "1.0",
-  "issue_date": "2026-12-23",
+  "issue_date": "2026-12-24",
   "revision": 1,
-  "generated_at": "2026-12-23 08:01:00",
+  "generated_at": "2026-12-24 08:04:00",
   "window": {
-    "start": "2026-12-16 08:01:00",
-    "end": "2026-12-23 08:01:00",
+    "start": "2026-12-17 08:04:00",
+    "end": "2026-12-24 08:04:00",
     "timezone": "Asia/Shanghai",
     "lookback_days": 7
   },
   "briefing": {
-    "headline": "金融分析与机器人数据：12月23日 AI 日报",
-    "takeaway": "关注金融文档、机器人数据和视频理解。",
+    "headline": "代理运行与端侧推理：12月24日 AI 日报",
+    "takeaway": "关注模型退役、代理交接和端侧视频分割的工程边界。",
     "actions": [
-      "核对金融文档引用与指标口径。",
-      "用固定样本评估机器人数据读取与视频理解。"
+      "核查旧模型依赖并运行回归。",
+      "为代理交接保留原始任务和审批记录。"
     ]
   },
-  "selection_notes": "新闻按滚动七天及历史 URL 去重；论文和 GitHub 项目独立列出。GitHub 查询 48/554 个候选，无法代表全站排名。",
+  "selection_notes": "新闻按滚动七天筛选；论文和项目独立列出。GitHub 查询 48/558 个候选，非全站排名。",
   "source_coverage": [
     {
       "id": "arxiv-ai",
       "status": "checked-partial",
-      "note": "公开页面覆盖有限，未核实内容不入选。"
+      "note": "已访问公开入口；未核实的候选不入选。"
     },
     {
       "id": "huggingface-blog",
       "status": "checked-partial",
-      "note": "公开页面覆盖有限，未核实内容不入选。"
+      "note": "已访问公开入口；未核实的候选不入选。"
     },
     {
       "id": "independent-evaluations",
       "status": "checked-partial",
-      "note": "公开页面覆盖有限，未核实内容不入选。"
+      "note": "已访问公开入口；未核实的候选不入选。"
     },
     {
       "id": "langchain",
       "status": "checked-partial",
-      "note": "公开页面覆盖有限，未核实内容不入选。"
+      "note": "已访问公开入口；未核实的候选不入选。"
     },
     {
       "id": "llamaindex",
       "status": "checked-partial",
-      "note": "公开页面覆盖有限，未核实内容不入选。"
+      "note": "已访问公开入口；未核实的候选不入选。"
     },
     {
       "id": "modelcontextprotocol",
       "status": "checked-partial",
-      "note": "公开页面覆盖有限，未核实内容不入选。"
+      "note": "已访问公开入口；未核实的候选不入选。"
     },
     {
       "id": "openai-news",
       "status": "checked-partial",
-      "note": "公开页面覆盖有限，未核实内容不入选。"
+      "note": "已访问公开入口；未核实的候选不入选。"
     },
     {
       "id": "mcp-registry-practice",
       "status": "checked-partial",
-      "note": "公开页面覆盖有限，未核实内容不入选。"
+      "note": "已访问公开入口；未核实的候选不入选。"
     },
     {
       "id": "tinyfish-practice-discovery",
       "status": "checked-partial",
-      "note": "公开页面覆盖有限，未核实内容不入选。"
+      "note": "已访问公开入口；未核实的候选不入选。"
     }
   ],
   "coverage_gaps": [
-    "独立评测渠道与实践发现覆盖有限，未核实的内容未入选。",
-    "GitHub 新项目缺少有效日增长基线。"
+    "独立评测和MCP实践仅检查公开入口，未核实足够的新材料。",
+    "TinyFish未调用付费服务。"
   ],
   "items": [
     {
-      "item_id": "finance-20261223",
+      "item_id": "openai-retirement-20261224",
       "type": "product",
-      "title": "GPT-6.3 Astra更新金融分析工具",
-      "published_at": "2026-12-22",
-      "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates/",
-      "summary": "OpenAI介绍金融服务产品使用Astra处理金融搜索与文档分析。",
-      "why_it_matters": "编辑判断：财务分析需要区分并购带来的增长与有机增长。",
-      "application": "用带引用的财报验证指标口径。",
-      "evidence_note": "发布方展示金融文档分析示例。",
-      "caveats": "效果由厂商描述，需人工复核。",
+      "title": "OpenAI调整旧模型在ChatGPT中的可用范围",
+      "published_at": "2026-12-23",
+      "canonical_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "summary": "OpenAI说明GPT-5.6 Sol和Terra在部分ChatGPT产品中退役，API不受该次调整影响，部分工作区保留访问。",
+      "why_it_matters": "编辑判断：产品与API的退役节奏不同。",
+      "application": "检查工作区和Codex模型配置，回归测试替代模型。",
+      "evidence_note": "官方12月23日发布说明。",
+      "caveats": "适用范围受套餐和工作区设置影响。",
       "sources": [
         {
           "title": "原文",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
         }
       ]
     },
     {
-      "item_id": "lerobot-20261223",
-      "type": "open-source",
-      "title": "LeRobot按片段流式读取大型机器人数据",
-      "published_at": "2026-12-22",
-      "canonical_url": "https://huggingface.co/blog/lerobot/streaming-dataloader",
-      "summary": "加载器按片段读取压缩视频并在有限内存池混合样本。",
-      "why_it_matters": "编辑判断：避免全量下载有助于扩展机器人训练。",
-      "application": "固定数据版本并检查每轮样本覆盖和吞吐。",
-      "evidence_note": "作者介绍视频索引、预取和采样策略。",
-      "caveats": "吞吐依赖网络和解码能力，采样并非全局均匀打乱。",
+      "item_id": "langsmith-prod-20261224",
+      "type": "practice",
+      "title": "LangChain梳理代理上线后的运行保障",
+      "published_at": "2026-12-23",
+      "canonical_url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+      "summary": "文章讨论持久队列、检查点、并发和敏感工具审批。",
+      "why_it_matters": "编辑判断：长任务需要可恢复状态与权限边界。",
+      "application": "模拟服务重启与重复请求，检查恢复和审批。",
+      "evidence_note": "LangChain产品架构说明。",
+      "caveats": "厂商方案，未提供独立性能验证。",
       "sources": [
         {
           "title": "原文",
-          "url": "https://huggingface.co/blog/lerobot/streaming-dataloader"
+          "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production"
         }
       ]
     },
     {
-      "item_id": "guard-20261223",
+      "item_id": "handoff-20261224",
       "type": "research",
-      "title": "IntuitionGuard从代理轨迹预测风险",
-      "published_at": "2026-12-22",
-      "canonical_url": "https://huggingface.co/blog/lucifertrj/welcome-intuitionguard-guardian-model-for-ai-agent",
-      "summary": "社区作者介绍3B和8B模型，对完整代理轨迹输出风险分数。",
-      "why_it_matters": "编辑判断：跨步骤风险需要结合工具输入输出判断。",
-      "application": "用人工标注轨迹校准阈值并保留人工审批。",
-      "evidence_note": "作者使用6000条轨迹训练并报告去重方法。",
-      "caveats": "评分受训练分布及长轨迹截断影响。",
+      "title": "代理交接实验暴露指令歧义",
+      "published_at": "2026-12-23",
+      "canonical_url": "https://huggingface.co/blog/prabhatkr/agent-handoff-bench",
+      "summary": "作者构建多代理交接测试并对比不同信息传递方式。",
+      "why_it_matters": "编辑判断：中间步骤可能丢失原始目标。",
+      "application": "在交接记录中保留原始请求并测试歧义样例。",
+      "evidence_note": "社区作者公开测试任务与评分。",
+      "caveats": "模拟用户与固定模板限制外推。",
       "sources": [
         {
           "title": "原文",
-          "url": "https://huggingface.co/blog/lucifertrj/welcome-intuitionguard-guardian-model-for-ai-agent"
+          "url": "https://huggingface.co/blog/prabhatkr/agent-handoff-bench"
         }
       ]
     },
     {
-      "item_id": "winograd-20261223",
+      "item_id": "quant-20261224",
+      "type": "practice",
+      "title": "Clover本地推理对照量化与解码方式",
+      "published_at": "2026-12-23",
+      "canonical_url": "https://huggingface.co/blog/jx25520/quantizing-clover-35b-for-local-performance",
+      "summary": "作者比较不同量化配置及自推测解码的吞吐和任务表现。",
+      "why_it_matters": "编辑判断：速度与代码任务质量需一起测量。",
+      "application": "固定硬件、上下文长度和任务集再比较。",
+      "evidence_note": "社区文章报告本地测量。",
+      "caveats": "结果依赖运行时与硬件，部分代码测试受缺失依赖影响。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/jx25520/quantizing-clover-35b-for-local-performance"
+        }
+      ]
+    },
+    {
+      "item_id": "prosus-20261224",
       "type": "research",
-      "title": "六语言实验检查语法能否消解指代",
-      "published_at": "2026-12-22",
-      "canonical_url": "https://huggingface.co/blog/prabhatkr/ambiguity-agreement-and-roles",
-      "summary": "作者在六种语言的Winograd题集上研究语法线索，并测试代码操作数角色。",
-      "why_it_matters": "编辑判断：明确任务中的角色有助于发现提示歧义。",
-      "application": "对指代含糊的需求添加角色与输入输出示例。",
-      "evidence_note": "作者使用273道Winograd题。",
-      "caveats": "题集可能存在偏差，不能直接推断真实代理表现。",
+      "title": "生成式首页实验用替换对照检查奖励",
+      "published_at": "2026-12-23",
+      "canonical_url": "https://huggingface.co/blog/ProsusAI/we-asked-our-model-to-build-a-better-homepage-it-l",
+      "summary": "作者用清空或交换轮播内容的对照检查模型是否真正改善订单。",
+      "why_it_matters": "编辑判断：行为奖励可能混入用户本来的购买意图。",
+      "application": "为推荐实验设计随机对照并记录曝光。",
+      "evidence_note": "作者描述其商业场景实验。",
+      "caveats": "结论依赖该平台用户和实验分组。",
       "sources": [
         {
           "title": "原文",
-          "url": "https://huggingface.co/blog/prabhatkr/ambiguity-agreement-and-roles"
+          "url": "https://huggingface.co/blog/ProsusAI/we-asked-our-model-to-build-a-better-homepage-it-l"
         }
       ]
     },
     {
-      "item_id": "cvpr2025-vista",
+      "item_id": "cvpr2025-edgetam",
       "type": "paper",
       "editorial_section": "deep_dive",
-      "paper_id": "CVPR2025:Ren_VISTA",
+      "paper_id": "CVPR2025:Zhou_EdgeTAM",
       "conference": "CVPR",
       "conference_year": 2025,
-      "analysis_date": "2026-12-23",
-      "title": "历史论文专题 · VISTA合成长视频指令数据",
-      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Ren_VISTA_Enhancing_Long-Duration_and_High-Resolution_Video_Understanding_by_Video_Spatiotemporal_CVPR_2025_paper.pdf",
-      "summary": "VISTA从已有视频字幕合成时空增强指令数据，构建约40万条样本，并提出高分辨率视频评测集。",
-      "why_it_matters": "编辑判断：数据增强可补充长视频训练样本。",
-      "application": "在目标视频上验证长时定位与细节问答。",
-      "technical_analysis": "从Panda-70M等视频字幕抽取同源片段，拼接长序列或排列高分辨率网格，再据字幕生成时序问答。用合成数据微调视频多模态模型。",
-      "evidence_note": "表2中VideoLLaVA在无字幕Video-MME平均分由39.5升至43.7；表4固定训练样本数，用等量VideoChat2-IT替换被移除子集，VISTA-Mantis的HRVideoBench由51.0降至44.5（移除全部增强）。",
-      "caveats": "作者报告的结果依赖训练数据与评测设置；VideoLLaVA还混入30万短视频样本。合成视频不能覆盖真实长程因果关系，需在目标领域复测。",
+      "analysis_date": "2026-12-24",
+      "title": "论文深读：EdgeTAM压缩视频分割记忆",
+      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhou_EdgeTAM_On-Device_Track_Anything_Model_CVPR_2025_paper.pdf",
+      "summary": "作者针对SAM 2记忆注意力开销，引入保留二维空间结构的轻量压缩模块。",
+      "why_it_matters": "编辑判断：端侧视频分割需要同时优化编码和记忆读取。",
+      "application": "在目标手机上测量延迟和遮挡后的分割质量。",
+      "technical_analysis": "先编码帧和对象记忆，以全局及局部可学习查询压缩记忆，再用注意力融合当前帧；训练时用SAM 2蒸馏。",
+      "evidence_note": "表2中iPhone 15 Pro Max上EdgeTAM为15.7 FPS，SAM 2-B+为0.7 FPS；SA-V验证集分别为72.3和73.6。表3比较池化、二维感知器和蒸馏。",
+      "caveats": "速度依赖设备和编译配置，精度在部分数据集下降。",
       "deep_dive": {
-        "authors": "Weiming Ren、Huan Yang、Jie Min、Cong Wei、Wenhu Chen",
-        "question": "如何在缺少长时、高分辨率标注时改善视频理解？",
+        "authors": "Chong Zhou等",
+        "question": "如何降低提示式视频分割的记忆读取成本？",
         "method": [
-          "选取同源短片及字幕，按时间拼接或空间排列。",
-          "根据字幕生成事件关系、定位等问答，构建VISTA-400K。",
-          "微调VideoLLaVA、Mantis-Idefics2和LongVA并分别评测。"
+          "用RepViT-M1提取图像特征。",
+          "以全局和局部查询压缩帧级记忆，融合对象指针。",
+          "训练时蒸馏，再用长序列微调。"
         ],
         "experiments": [
-          "表2比较微调前后同一模型。VideoLLaVA使用8帧，Mantis使用24帧，LongVA使用64帧，跨模型分数不能视为同预算比较。",
-          "表4在Mantis-Idefics2上用等量VideoChat2-IT样本替换各子集。移除空间NIAH后HRVideoBench为47.5，完整数据为51.0。"
+          "表2使用同一模型评估多个视频数据集，A100速度使用torch compile，手机使用CoreML。",
+          "表3a在相同15.7 FPS下，平均池化的SA-V验证分数61.8，二维感知器64.4，加入蒸馏65.7。"
         ],
-        "limitations": "依赖原始字幕质量及合成方式；HRVideoBench只有200道选择题，覆盖有限。",
+        "limitations": "作者设备测量不保证其他芯片或长视频上的速度，训练数据规模较大。",
         "reproduction": [
-          "核对原始视频与字幕的使用许可，准备数据及模型权重。",
-          "按第2节生成拼接、网格及问答，固定样本数和帧预算。",
-          "按第4.1节设置微调，对照原模型及等量替换消融。",
-          "分别在Video-MME和HRVideoBench评测，记录帧数与分辨率。"
+          "准备公开权重及许可允许的SA-V、DAVIS等数据。",
+          "按第4.1节配置1024输入和记忆查询，训练或加载模型。",
+          "在相同设备与提示协议下比较分数、FPS和内存。"
         ]
       },
       "sources": [
         {
-          "title": "CVPR论文",
-          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Ren_VISTA_Enhancing_Long-Duration_and_High-Resolution_Video_Understanding_by_Video_Spatiotemporal_CVPR_2025_paper.pdf"
+          "title": "CVPR正式论文",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhou_EdgeTAM_On-Device_Track_Anything_Model_CVPR_2025_paper.pdf"
         }
       ]
     },
     {
-      "item_id": "github-R_kgDOWTCaZA",
+      "item_id": "github-R_kgDOWdIU7w",
       "type": "github",
       "editorial_section": "github_radar",
-      "title": "Rustyard汇总Rust应用的安装入口",
-      "canonical_url": "https://github.com/rustyardorg/rustyard",
-      "summary": "开发者可搜索 Rust 应用替代品，查看功能差异并安装。",
-      "why_it_matters": "编辑判断：统一入口有助于比较工具的替代成本。",
-      "application": "先在测试环境核对包来源和校验值。",
-      "evidence_note": "GitHub API 与仓库 README；MIT 许可证。新项目观察。",
-      "caveats": "未独立实测；无有效日增量基线，不能判断飙升。",
+      "title": "Dardo在Mac上提供语音屏幕代理",
+      "canonical_url": "https://github.com/manurueda/dardo",
+      "summary": "项目用语音输入驱动屏幕点击与输入，支持多种模型来源。",
+      "why_it_matters": "编辑判断：可用于探索本地语音与桌面操作的结合。",
+      "application": "在隔离账户中测试权限与错误恢复。",
+      "evidence_note": "GitHub API 和 README，许可证 MIT；新项目观察。",
+      "caveats": "未独立实测；无有效增长基线。",
       "github_metrics": {
-        "stars": 1199,
-        "observed_at": "2026-12-22T23:57:44.379Z",
+        "stars": 84,
+        "observed_at": "2026-12-24T00:01:23.684Z",
         "stars_delta": null,
         "previous_observed_at": null
       },
       "sources": [
         {
           "title": "仓库 README",
-          "url": "https://github.com/rustyardorg/rustyard"
+          "url": "https://github.com/manurueda/dardo"
         }
       ]
     },
     {
-      "item_id": "github-R_kgDOWATNIA",
+      "item_id": "github-R_kgDOWAcDgA",
       "type": "github",
       "editorial_section": "github_radar",
-      "title": "Kajo在终端旁显示Git与JSON视图",
-      "canonical_url": "https://github.com/yairfalse/kajo",
-      "summary": "Kajo 为 macOS 和 Linux 提供本地终端，可在旁侧展示 Git 图和 JSON。",
-      "why_it_matters": "编辑判断：终端输出可视化有助于检查代理生成的结构化结果。",
-      "application": "用无敏感数据的 JSON 和测试仓库试用。",
-      "evidence_note": "GitHub API 与仓库 README；MIT 许可证。新项目观察。",
-      "caveats": "未独立实测；无有效日增量基线，不能判断飙升。",
+      "title": "CresoEdit在原生编辑器中并排运行编码代理",
+      "canonical_url": "https://github.com/cresohq/cresoedit",
+      "summary": "项目提供多个编码代理的并行视图和变更审查。",
+      "why_it_matters": "编辑判断：并排查看变更有助于比较代理工作流。",
+      "application": "用测试仓库核对代理修改与撤销行为。",
+      "evidence_note": "GitHub API 和 README，许可证 GPL-3.0；新项目观察。",
+      "caveats": "未独立实测；无有效增长基线。",
       "github_metrics": {
-        "stars": 10,
-        "observed_at": "2026-12-22T23:57:47.005Z",
+        "stars": 50,
+        "observed_at": "2026-12-24T00:01:25.701Z",
         "stars_delta": null,
         "previous_observed_at": null
       },
       "sources": [
         {
           "title": "仓库 README",
-          "url": "https://github.com/yairfalse/kajo"
+          "url": "https://github.com/cresohq/cresoedit"
         }
       ]
     }
