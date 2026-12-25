@@ -1,5 +1,12 @@
 [
   {
+    "issue_date": "2026-12-25",
+    "revision": 1,
+    "title": "视觉动作规划与嵌入服务：12月25日 AI 日报",
+    "item_count": 4,
+    "path": "data/archive/2026-12-25-r1.json"
+  },
+  {
     "issue_date": "2026-12-24",
     "revision": 1,
     "title": "代理运行与端侧推理：12月24日 AI 日报",

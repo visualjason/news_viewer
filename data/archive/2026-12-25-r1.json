@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "issue_date": "2026-12-25",
+  "revision": 1,
+  "generated_at": "2026-12-25 08:07:00",
+  "window": {
+    "start": "2026-12-18 08:07:00",
+    "end": "2026-12-25 08:07:00",
+    "timezone": "Asia/Shanghai",
+    "lookback_days": 7
+  },
+  "briefing": {
+    "headline": "视觉动作规划与嵌入服务：12月25日 AI 日报",
+    "takeaway": "关注动作上下文、推理耗时和长视频深度一致性。",
+    "actions": [
+      "固定输入与硬件测量端到端延迟。",
+      "长视频评估同时检查精度和尺度漂移。"
+    ]
+  },
+  "selection_notes": "新闻按七天窗口与历史URL筛选。GitHub 查询 48/565 个候选。",
+  "source_coverage": [
+    {
+      "id": "arxiv-ai",
+      "status": "checked-partial",
+      "note": "已检查公开入口，未核实内容未入选。"
+    },
+    {
+      "id": "huggingface-blog",
+      "status": "checked-partial",
+      "note": "已检查公开入口，未核实内容未入选。"
+    },
+    {
+      "id": "independent-evaluations",
+      "status": "checked-partial",
+      "note": "已检查公开入口，未核实内容未入选。"
+    },
+    {
+      "id": "langchain",
+      "status": "checked-partial",
+      "note": "已检查公开入口，未核实内容未入选。"
+    },
+    {
+      "id": "llamaindex",
+      "status": "checked-partial",
+      "note": "已检查公开入口，未核实内容未入选。"
+    },
+    {
+      "id": "modelcontextprotocol",
+      "status": "checked-partial",
+      "note": "已检查公开入口，未核实内容未入选。"
+    },
+    {
+      "id": "openai-news",
+      "status": "checked-partial",
+      "note": "已检查公开入口，未核实内容未入选。"
+    },
+    {
+      "id": "mcp-registry-practice",
+      "status": "checked-partial",
+      "note": "已检查公开入口，未核实内容未入选。"
+    },
+    {
+      "id": "tinyfish-practice-discovery",
+      "status": "checked-partial",
+      "note": "已检查公开入口，未核实内容未入选。"
+    }
+  ],
+  "coverage_gaps": [
+    "独立评测、MCP和TinyFish仅检查公开入口，未调用付费服务。"
+  ],
+  "items": [
+    {
+      "item_id": "planner-20261225",
+      "type": "research",
+      "title": "视觉动作模型需要怎样的规划上下文",
+      "published_at": "2026-12-24",
+      "canonical_url": "https://huggingface.co/blog/Choiszt/context-for-vla",
+      "summary": "社区研究比较六类视觉语言动作模型的上下文输入，报告三维偏移信息对目标选择的帮助。",
+      "why_it_matters": "编辑判断：规划器输出的内容形式会影响动作策略。",
+      "application": "对比描述文本与目标坐标，并固定训练预算。",
+      "evidence_note": "作者报告模拟任务与多种策略。",
+      "caveats": "模拟结果不能直接推断真实机器人成功率。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/Choiszt/context-for-vla"
+        }
+      ]
+    },
+    {
+      "item_id": "embeddings-20261225",
+      "type": "practice",
+      "title": "嵌入服务先分解请求耗时再优化",
+      "published_at": "2026-12-24",
+      "canonical_url": "https://huggingface.co/blog/RightNowAI/make-an-embeddings-model-run-faster",
+      "summary": "作者以TEI为例区分分词、排队与模型计算时间，讨论批处理和推理优化。",
+      "why_it_matters": "编辑判断：端到端瓶颈可能位于GPU以外。",
+      "application": "记录各阶段耗时并用固定输入长度压测。",
+      "evidence_note": "文章展示单一模型的测量。",
+      "caveats": "吞吐收益随硬件和负载变化。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/RightNowAI/make-an-embeddings-model-run-faster"
+        }
+      ]
+    },
+    {
+      "item_id": "quant-20261225",
+      "type": "practice",
+      "title": "本地模型量化需同时检查任务质量",
+      "published_at": "2026-12-23",
+      "canonical_url": "https://huggingface.co/blog/jx25520/quantizing-clover-35b-for-local-performance",
+      "summary": "社区作者对量化模型和自推测解码开展本地吞吐与任务测试。",
+      "why_it_matters": "编辑判断：解码加速与任务成功率应一起评估。",
+      "application": "固定硬件并记录依赖缺失导致的失败。",
+      "evidence_note": "作者报告本地运行结果。",
+      "caveats": "测试环境缺失库会影响代码任务结果。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/jx25520/quantizing-clover-35b-for-local-performance"
+        }
+      ]
+    },
+    {
+      "item_id": "cvpr2025-video-depth-anything",
+      "type": "paper",
+      "editorial_section": "deep_dive",
+      "paper_id": "CVPR2025:Chen_Video_Depth_Anything",
+      "conference": "CVPR",
+      "conference_year": 2025,
+      "analysis_date": "2026-12-25",
+      "title": "论文深读：视频深度估计如何抑制尺度漂移",
+      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_Video_Depth_Anything_Consistent_Depth_Estimation_for_Super-Long_Videos_CVPR_2025_paper.pdf",
+      "summary": "Video Depth Anything在单目深度模型上加入时空预测头和时间梯度损失，利用关键帧参考连接长视频窗口。",
+      "why_it_matters": "编辑判断：长视频的逐帧深度预测容易出现尺度变化。",
+      "application": "在固定相机和运动相机视频上同时测量深度误差及时间一致性。",
+      "technical_analysis": "以Depth Anything V2为基础提取帧特征，用时空头预测深度，以时间梯度匹配约束变化。推理时重叠窗口插值并引入前窗关键帧。",
+      "evidence_note": "表4在TartanAir和VKITTI比较损失，TGM+SSI的AbsRel为0.166、TAE为0.767，OPW+SSI分别为0.182、0.918。",
+      "caveats": "第4.3节指出短评测片段可能掩盖长序列累积漂移；需在目标视频上验证。",
+      "deep_dive": {
+        "authors": "Sili Chen等",
+        "question": "如何保持长视频单目深度的时间与尺度一致性？",
+        "method": [
+          "提取逐帧特征并通过时空预测头估计深度。",
+          "训练时匹配时间深度梯度并使用空间损失。",
+          "推理时用重叠插值和关键帧参考连接窗口。"
+        ],
+        "experiments": [
+          "第4.3节表4使用窗口16的VDA-S，对比不同时间损失。TGM+SSI的TAE为0.767，VideoAlign+SSI为1.207。",
+          "表5比较窗口拼接策略；图7长视频展示仅重叠对齐的尺度漂移。"
+        ],
+        "limitations": "单目深度存在尺度歧义；短片指标不能完全反映分钟级漂移。",
+        "reproduction": [
+          "准备许可允许的视频深度训练集和Depth Anything V2权重。",
+          "按第4节配置时空头和时间损失，固定窗口长度。",
+          "比较独立窗口、重叠插值与关键帧方案，记录AbsRel和TAE。"
+        ]
+      },
+      "sources": [
+        {
+          "title": "CVPR论文",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_Video_Depth_Anything_Consistent_Depth_Estimation_for_Super-Long_Videos_CVPR_2025_paper.pdf"
+        }
+      ]
+    }
+  ]
+}
