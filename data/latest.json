@@ -1,167 +1,148 @@
 {
   "schema_version": "1.0",
-  "issue_date": "2026-12-25",
+  "issue_date": "2026-12-26",
   "revision": 1,
-  "generated_at": "2026-12-25 08:07:00",
+  "generated_at": "2026-12-26 08:08:00",
   "window": {
-    "start": "2026-12-18 08:07:00",
-    "end": "2026-12-25 08:07:00",
+    "start": "2026-12-19 08:08:00",
+    "end": "2026-12-26 08:08:00",
     "timezone": "Asia/Shanghai",
     "lookback_days": 7
   },
   "briefing": {
-    "headline": "视觉动作规划与嵌入服务：12月25日 AI 日报",
-    "takeaway": "关注动作上下文、推理耗时和长视频深度一致性。",
+    "headline": "本地推理与三维分割：12月26日 AI 日报",
+    "takeaway": "关注推理引擎适配与跨视角实例关联。",
     "actions": [
-      "固定输入与硬件测量端到端延迟。",
-      "长视频评估同时检查精度和尺度漂移。"
+      "固定版本验证推理结果。",
+      "用多视角标注复测分割质量。"
     ]
   },
-  "selection_notes": "新闻按七天窗口与历史URL筛选。GitHub 查询 48/565 个候选。",
+  "selection_notes": "新闻按七天窗口和历史URL筛选。GitHub 查询 48/568 个候选。",
   "source_coverage": [
     {
       "id": "arxiv-ai",
       "status": "checked-partial",
-      "note": "已检查公开入口，未核实内容未入选。"
+      "note": "公开入口覆盖有限。"
     },
     {
       "id": "huggingface-blog",
       "status": "checked-partial",
-      "note": "已检查公开入口，未核实内容未入选。"
+      "note": "公开入口覆盖有限。"
     },
     {
       "id": "independent-evaluations",
       "status": "checked-partial",
-      "note": "已检查公开入口，未核实内容未入选。"
+      "note": "公开入口覆盖有限。"
     },
     {
       "id": "langchain",
       "status": "checked-partial",
-      "note": "已检查公开入口，未核实内容未入选。"
+      "note": "公开入口覆盖有限。"
     },
     {
       "id": "llamaindex",
       "status": "checked-partial",
-      "note": "已检查公开入口，未核实内容未入选。"
+      "note": "公开入口覆盖有限。"
     },
     {
       "id": "modelcontextprotocol",
       "status": "checked-partial",
-      "note": "已检查公开入口，未核实内容未入选。"
+      "note": "公开入口覆盖有限。"
     },
     {
       "id": "openai-news",
       "status": "checked-partial",
-      "note": "已检查公开入口，未核实内容未入选。"
+      "note": "公开入口覆盖有限。"
     },
     {
       "id": "mcp-registry-practice",
       "status": "checked-partial",
-      "note": "已检查公开入口，未核实内容未入选。"
+      "note": "公开入口覆盖有限。"
     },
     {
       "id": "tinyfish-practice-discovery",
       "status": "checked-partial",
-      "note": "已检查公开入口，未核实内容未入选。"
+      "note": "公开入口覆盖有限。"
     }
   ],
   "coverage_gaps": [
-    "独立评测、MCP和TinyFish仅检查公开入口，未调用付费服务。"
+    "独立评测与MCP仅覆盖公开入口，TinyFish未调用付费服务。"
   ],
   "items": [
     {
-      "item_id": "planner-20261225",
-      "type": "research",
-      "title": "视觉动作模型需要怎样的规划上下文",
-      "published_at": "2026-12-24",
-      "canonical_url": "https://huggingface.co/blog/Choiszt/context-for-vla",
-      "summary": "社区研究比较六类视觉语言动作模型的上下文输入，报告三维偏移信息对目标选择的帮助。",
-      "why_it_matters": "编辑判断：规划器输出的内容形式会影响动作策略。",
-      "application": "对比描述文本与目标坐标，并固定训练预算。",
-      "evidence_note": "作者报告模拟任务与多种策略。",
-      "caveats": "模拟结果不能直接推断真实机器人成功率。",
+      "item_id": "clover-20261226",
+      "type": "open-source",
+      "title": "Clover扩展本地推理引擎支持",
+      "published_at": "2026-12-25",
+      "canonical_url": "https://huggingface.co/blog/Diffuspace/clover-local-deployment-update",
+      "summary": "作者介绍Clover在SGLang、Basalt和Strata上的适配进展，部分优化仍在分支中。",
+      "why_it_matters": "编辑判断：部署前需要区分上游合并和实验分支。",
+      "application": "固定引擎版本，验证输出一致性和吞吐。",
+      "evidence_note": "社区作者发布适配状态与设备测量。",
+      "caveats": "结果依赖显存、批次与输入长度。",
       "sources": [
         {
           "title": "原文",
-          "url": "https://huggingface.co/blog/Choiszt/context-for-vla"
+          "url": "https://huggingface.co/blog/Diffuspace/clover-local-deployment-update"
         }
       ]
     },
     {
-      "item_id": "embeddings-20261225",
+      "item_id": "glm-20261226",
       "type": "practice",
-      "title": "嵌入服务先分解请求耗时再优化",
-      "published_at": "2026-12-24",
-      "canonical_url": "https://huggingface.co/blog/RightNowAI/make-an-embeddings-model-run-faster",
-      "summary": "作者以TEI为例区分分词、排队与模型计算时间，讨论批处理和推理优化。",
-      "why_it_matters": "编辑判断：端到端瓶颈可能位于GPU以外。",
-      "application": "记录各阶段耗时并用固定输入长度压测。",
-      "evidence_note": "文章展示单一模型的测量。",
-      "caveats": "吞吐收益随硬件和负载变化。",
+      "title": "GLM Flash服务比较长上下文工具调用",
+      "published_at": "2026-12-25",
+      "canonical_url": "https://huggingface.co/blog/Oathbreaker-AI/uncensored-glm-5-3-flash-api",
+      "summary": "服务商报告GLM-5.3 Flash在长对话工具调用中的测试与成本。",
+      "why_it_matters": "编辑判断：长上下文容量不保证工具调用稳定。",
+      "application": "在长会话末尾测试强制工具调用。",
+      "evidence_note": "服务提供商自行测试并公开部分评测材料。",
+      "caveats": "商业关联可能影响选择，测试不能代表全部任务。",
       "sources": [
         {
           "title": "原文",
-          "url": "https://huggingface.co/blog/RightNowAI/make-an-embeddings-model-run-faster"
+          "url": "https://huggingface.co/blog/Oathbreaker-AI/uncensored-glm-5-3-flash-api"
         }
       ]
     },
     {
-      "item_id": "quant-20261225",
-      "type": "practice",
-      "title": "本地模型量化需同时检查任务质量",
-      "published_at": "2026-12-23",
-      "canonical_url": "https://huggingface.co/blog/jx25520/quantizing-clover-35b-for-local-performance",
-      "summary": "社区作者对量化模型和自推测解码开展本地吞吐与任务测试。",
-      "why_it_matters": "编辑判断：解码加速与任务成功率应一起评估。",
-      "application": "固定硬件并记录依赖缺失导致的失败。",
-      "evidence_note": "作者报告本地运行结果。",
-      "caveats": "测试环境缺失库会影响代码任务结果。",
-      "sources": [
-        {
-          "title": "原文",
-          "url": "https://huggingface.co/blog/jx25520/quantizing-clover-35b-for-local-performance"
-        }
-      ]
-    },
-    {
-      "item_id": "cvpr2025-video-depth-anything",
+      "item_id": "cvpr2025-unified-lift",
       "type": "paper",
       "editorial_section": "deep_dive",
-      "paper_id": "CVPR2025:Chen_Video_Depth_Anything",
+      "paper_id": "CVPR2025:Zhu_Unified_Lift",
       "conference": "CVPR",
       "conference_year": 2025,
-      "analysis_date": "2026-12-25",
-      "title": "论文深读：视频深度估计如何抑制尺度漂移",
-      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_Video_Depth_Anything_Consistent_Depth_Estimation_for_Super-Long_Videos_CVPR_2025_paper.pdf",
-      "summary": "Video Depth Anything在单目深度模型上加入时空预测头和时间梯度损失，利用关键帧参考连接长视频窗口。",
-      "why_it_matters": "编辑判断：长视频的逐帧深度预测容易出现尺度变化。",
-      "application": "在固定相机和运动相机视频上同时测量深度误差及时间一致性。",
-      "technical_analysis": "以Depth Anything V2为基础提取帧特征，用时空头预测深度，以时间梯度匹配约束变化。推理时重叠窗口插值并引入前窗关键帧。",
-      "evidence_note": "表4在TartanAir和VKITTI比较损失，TGM+SSI的AbsRel为0.166、TAE为0.767，OPW+SSI分别为0.182、0.918。",
-      "caveats": "第4.3节指出短评测片段可能掩盖长序列累积漂移；需在目标视频上验证。",
+      "analysis_date": "2026-12-26",
+      "title": "论文深读：Unified-Lift将二维实例映射到三维高斯",
+      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhu_Rethinking_End-to-End_2D_to_3D_Scene_Segmentation_in_Gaussian_Splatting_CVPR_2025_paper.pdf",
+      "summary": "作者用高斯特征和对象码本建立跨视角实例关联，减少对聚类后处理的依赖。",
+      "why_it_matters": "编辑判断：跨视角一致性有助于场景编辑。",
+      "application": "用多视角标注检查遮挡与小物体边界。",
+      "technical_analysis": "从多视角图像获得SAM掩码，在高斯场中学习实例特征，通过码本关联对象并过滤噪声标签。",
+      "evidence_note": "表1在LERF-Mask报告mIoU 80.9%，Gaussian Grouping为72.8%；表2在自建Replica评估中分别为41.6%与23.6%。",
+      "caveats": "二维掩码质量影响结果；Replica为作者重新准备的数据，需保持相同评估协议。",
       "deep_dive": {
-        "authors": "Sili Chen等",
-        "question": "如何保持长视频单目深度的时间与尺度一致性？",
+        "authors": "Zhu等",
+        "question": "如何避免不同视角的实例ID冲突？",
         "method": [
-          "提取逐帧特征并通过时空预测头估计深度。",
-          "训练时匹配时间深度梯度并使用空间损失。",
-          "推理时用重叠插值和关键帧参考连接窗口。"
+          "生成二维实例掩码并训练高斯特征。",
+          "学习对象码本并关联特征，过滤噪声标签。"
         ],
         "experiments": [
-          "第4.3节表4使用窗口16的VDA-S，对比不同时间损失。TGM+SSI的TAE为0.767，VideoAlign+SSI为1.207。",
-          "表5比较窗口拼接策略；图7长视频展示仅重叠对齐的尺度漂移。"
+          "第4.2节表1比较三场景LERF-Mask的区域和边界IoU。",
+          "表2按最佳IoU匹配计算Replica的mIoU和F分数；作者重新评估对照方法。"
         ],
-        "limitations": "单目深度存在尺度歧义；短片指标不能完全反映分钟级漂移。",
+        "limitations": "依赖多视角重建和二维掩码质量。",
         "reproduction": [
-          "准备许可允许的视频深度训练集和Depth Anything V2权重。",
-          "按第4节配置时空头和时间损失，固定窗口长度。",
-          "比较独立窗口、重叠插值与关键帧方案，记录AbsRel和TAE。"
+          "准备带相机位姿的多视角图像与掩码。",
+          "训练3D高斯场、实例特征和码本。",
+          "按第4节匹配协议评估区域与边界指标。"
         ]
       },
       "sources": [
         {
           "title": "CVPR论文",
-          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_Video_Depth_Anything_Consistent_Depth_Estimation_for_Super-Long_Videos_CVPR_2025_paper.pdf"
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhu_Rethinking_End-to-End_2D_to_3D_Scene_Segmentation_in_Gaussian_Splatting_CVPR_2025_paper.pdf"
         }
       ]
     }

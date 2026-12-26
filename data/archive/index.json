@@ -1,5 +1,12 @@
 [
   {
+    "issue_date": "2026-12-26",
+    "revision": 1,
+    "title": "本地推理与三维分割：12月26日 AI 日报",
+    "item_count": 3,
+    "path": "data/archive/2026-12-26-r1.json"
+  },
+  {
     "issue_date": "2026-12-25",
     "revision": 1,
     "title": "视觉动作规划与嵌入服务：12月25日 AI 日报",
