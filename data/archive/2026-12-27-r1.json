@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "issue_date": "2026-12-27",
+  "revision": 1,
+  "generated_at": "2026-12-27 08:08:00",
+  "window": {
+    "start": "2026-12-20 08:08:00",
+    "end": "2026-12-27 08:08:00",
+    "timezone": "Asia/Shanghai",
+    "lookback_days": 7
+  },
+  "briefing": {
+    "headline": "代理实践与三维检测：12月27日 AI 日报",
+    "takeaway": "关注参数绑定、本地推理与稀疏标注检测。",
+    "actions": [
+      "固定版本验证推理结果。",
+      "用多视角标注复测分割质量。"
+    ]
+  },
+  "selection_notes": "新闻按七天窗口和历史URL筛选。GitHub 查询 48/548 个候选。",
+  "source_coverage": [
+    {
+      "id": "arxiv-ai",
+      "status": "checked-partial",
+      "note": "公开入口覆盖有限。"
+    },
+    {
+      "id": "huggingface-blog",
+      "status": "checked-partial",
+      "note": "公开入口覆盖有限。"
+    },
+    {
+      "id": "independent-evaluations",
+      "status": "checked-partial",
+      "note": "公开入口覆盖有限。"
+    },
+    {
+      "id": "langchain",
+      "status": "checked-partial",
+      "note": "公开入口覆盖有限。"
+    },
+    {
+      "id": "llamaindex",
+      "status": "checked-partial",
+      "note": "公开入口覆盖有限。"
+    },
+    {
+      "id": "modelcontextprotocol",
+      "status": "checked-partial",
+      "note": "公开入口覆盖有限。"
+    },
+    {
+      "id": "openai-news",
+      "status": "checked-partial",
+      "note": "公开入口覆盖有限。"
+    },
+    {
+      "id": "mcp-registry-practice",
+      "status": "checked-partial",
+      "note": "公开入口覆盖有限。"
+    },
+    {
+      "id": "tinyfish-practice-discovery",
+      "status": "checked-partial",
+      "note": "公开入口覆盖有限。"
+    }
+  ],
+  "coverage_gaps": [
+    "独立评测与MCP仅覆盖公开入口，TinyFish未调用付费服务。"
+  ],
+  "items": [
+    {
+      "item_id": "sql-20261227",
+      "type": "practice",
+      "title": "代理访问SQL时用绑定参数隔离数据",
+      "published_at": "2026-12-25",
+      "canonical_url": "https://huggingface.co/blog/prabhatkr/bound-parameters-for-llm-sql",
+      "summary": "作者用固定工具调用和十二类输入测试参数绑定。",
+      "why_it_matters": "编辑判断：查询结构和用户数据分离有助于防止注入。",
+      "application": "用驱动参数化接口测试引号与多语种输入。",
+      "evidence_note": "社区作者在KoshaDB与PostgreSQL驱动协议上演示。",
+      "caveats": "演示使用手写工具调用，不能代表模型自动生成质量。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/prabhatkr/bound-parameters-for-llm-sql"
+        }
+      ]
+    },
+    {
+      "item_id": "cpu-20261227",
+      "type": "research",
+      "title": "EGNIUM挑战赛征集CPU预训练数据",
+      "published_at": "2026-12-25",
+      "canonical_url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+      "summary": "活动要求提交领域数据，由组织方引擎在CPU上训练并评分。",
+      "why_it_matters": "编辑判断：固定训练与测试流程有助于比较数据贡献。",
+      "application": "核查数据许可并阅读比赛评分规则。",
+      "evidence_note": "组织方公布挑战与自身计时。",
+      "caveats": "引擎性能比较由组织方提供，尚未独立复现。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on"
+        }
+      ]
+    },
+    {
+      "item_id": "private-20261227",
+      "type": "practice",
+      "title": "私有编程推理按工作站记录配置",
+      "published_at": "2026-12-25",
+      "canonical_url": "https://huggingface.co/blog/RightNowAI/private-coding-models-on-developer-workstations",
+      "summary": "作者建议固定模型版本、上下文和GPU卸载设置测量本地推理。",
+      "why_it_matters": "编辑判断：不同机器的缓存行为会影响首字延迟。",
+      "application": "记录冷启动和长上下文两组延迟。",
+      "evidence_note": "社区作者提供llama.cpp测量流程。",
+      "caveats": "商业作者指南，性能依赖硬件和输入。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/RightNowAI/private-coding-models-on-developer-workstations"
+        }
+      ]
+    },
+    {
+      "item_id": "cvpr2025-sp3d",
+      "type": "paper",
+      "editorial_section": "deep_dive",
+      "paper_id": "CVPR2025:Zhao_SP3D",
+      "conference": "CVPR",
+      "conference_year": 2025,
+      "analysis_date": "2026-12-27",
+      "title": "论文深读：SP3D用跨模态提示辅助稀疏标注检测",
+      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhao_SP3D_Boosting_Sparsely-Supervised_3D_Object_Detection_via_Accurate_Cross-Modal_Semantic_CVPR_2025_paper.pdf",
+      "summary": "将二维语义转移至点云，生成伪标签预训练三维检测器，再以少量准确标注微调。",
+      "why_it_matters": "编辑判断：稀疏标注场景可以利用图像语义补充点云监督。",
+      "application": "在目标点云上比较固定标注预算的检测精度。",
+      "technical_analysis": "CPST过滤边界不可靠语义，DCPG从种子点生成候选框，DS分数筛选伪标签，再分阶段训练。",
+      "evidence_note": "表8在KITTI验证集以IoU 0.7评估汽车3D AP，中等难度从23.75升至38.00，比较无模块和完整配置。",
+      "caveats": "图像语义投影依赖标定，伪标签误差可能传递。",
+      "deep_dive": {
+        "authors": "Zhao等",
+        "question": "如何以少量三维标注训练检测器？",
+        "method": [
+          "从图像语义提取可靠点。",
+          "聚类生成候选框并按形状分数筛选。",
+          "预训练后使用稀疏真值微调。"
+        ],
+        "experiments": [
+          "表8在KITTI验证集对比掩码收缩、DCPG和DS分数组合，完整配置中等难度AP为38.00。"
+        ],
+        "limitations": "依赖相机点云标定和伪标签质量。",
+        "reproduction": [
+          "准备许可允许的同步图像、点云与标定。",
+          "固定标注比例生成伪标签并训练CenterPoint。",
+          "在同一验证集比较消融和AP。"
+        ]
+      },
+      "sources": [
+        {
+          "title": "CVPR论文",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhao_SP3D_Boosting_Sparsely-Supervised_3D_Object_Detection_via_Accurate_Cross-Modal_Semantic_CVPR_2025_paper.pdf"
+        }
+      ]
+    }
+  ]
+}

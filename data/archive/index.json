@@ -1,5 +1,12 @@
 [
   {
+    "issue_date": "2026-12-27",
+    "revision": 1,
+    "title": "代理实践与三维检测：12月27日 AI 日报",
+    "item_count": 4,
+    "path": "data/archive/2026-12-27-r1.json"
+  },
+  {
     "issue_date": "2026-12-26",
     "revision": 1,
     "title": "本地推理与三维分割：12月26日 AI 日报",
