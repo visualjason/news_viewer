@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "issue_date": "2026-12-27",
+  "issue_date": "2026-12-30",
   "revision": 1,
-  "generated_at": "2026-12-27 08:08:00",
+  "generated_at": "2026-12-30 22:59:06",
   "window": {
-    "start": "2026-12-20 08:08:00",
-    "end": "2026-12-27 08:08:00",
+    "start": "2026-12-23 22:59:06",
+    "end": "2026-12-30 22:59:06",
     "timezone": "Asia/Shanghai",
     "lookback_days": 7
   },
   "briefing": {
-    "headline": "代理实践与三维检测：12月27日 AI 日报",
-    "takeaway": "关注参数绑定、本地推理与稀疏标注检测。",
+    "headline": "编码代理成本与机器人数据：12月30日 AI 日报",
+    "takeaway": "关注代理成本归因、交接测试与机器人数据。",
     "actions": [
-      "固定版本验证推理结果。",
-      "用多视角标注复测分割质量。"
+      "关联编码代理费用与合并请求，单独审查调查任务。",
+      "用固定工具任务测试交接角色。"
     ]
   },
-  "selection_notes": "新闻按七天窗口和历史URL筛选。GitHub 查询 48/548 个候选。",
+  "selection_notes": "新闻按七天窗口和历史URL筛选。GitHub 查询 48/566 个候选。",
   "source_coverage": [
     {
       "id": "arxiv-ai",
@@ -70,97 +70,140 @@
   ],
   "items": [
     {
-      "item_id": "sql-20261227",
+      "item_id": "roi-20261230",
       "type": "practice",
-      "title": "代理访问SQL时用绑定参数隔离数据",
-      "published_at": "2026-12-25",
-      "canonical_url": "https://huggingface.co/blog/prabhatkr/bound-parameters-for-llm-sql",
-      "summary": "作者用固定工具调用和十二类输入测试参数绑定。",
-      "why_it_matters": "编辑判断：查询结构和用户数据分离有助于防止注入。",
-      "application": "用驱动参数化接口测试引号与多语种输入。",
-      "evidence_note": "社区作者在KoshaDB与PostgreSQL驱动协议上演示。",
-      "caveats": "演示使用手写工具调用，不能代表模型自动生成质量。",
+      "title": "LangChain按合并请求追踪编码代理成本",
+      "published_at": "2026-12-29",
+      "canonical_url": "https://www.langchain.com/blog/engineering-leaders-roi",
+      "summary": "LangChain介绍按任务类型统计每个完成任务和合并PR的成本。",
+      "why_it_matters": "编辑判断：成本归因有助于区分调查工作和交付工作。",
+      "application": "连接代理账单与PR记录，单独审查无PR任务。",
+      "evidence_note": "作者报告本团队内部开支。",
+      "caveats": "无PR不必然意味着浪费，调查也可能有价值。",
       "sources": [
         {
           "title": "原文",
-          "url": "https://huggingface.co/blog/prabhatkr/bound-parameters-for-llm-sql"
+          "url": "https://www.langchain.com/blog/engineering-leaders-roi"
         }
       ]
     },
     {
-      "item_id": "cpu-20261227",
+      "item_id": "handoff-20261230",
       "type": "research",
-      "title": "EGNIUM挑战赛征集CPU预训练数据",
-      "published_at": "2026-12-25",
-      "canonical_url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
-      "summary": "活动要求提交领域数据，由组织方引擎在CPU上训练并评分。",
-      "why_it_matters": "编辑判断：固定训练与测试流程有助于比较数据贡献。",
-      "application": "核查数据许可并阅读比赛评分规则。",
-      "evidence_note": "组织方公布挑战与自身计时。",
-      "caveats": "引擎性能比较由组织方提供，尚未独立复现。",
+      "title": "多代理交接测试扩展到真实工具调用任务",
+      "published_at": "2026-12-29",
+      "canonical_url": "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+      "summary": "社区作者用300项BFCL任务测试不同交接方式，公开运行记录和评分。",
+      "why_it_matters": "编辑判断：交接链可能逐步丢失参数角色。",
+      "application": "在固定任务上比较原始请求与结构化交接。",
+      "evidence_note": "作者公开任务、运行器和调用记录。",
+      "caveats": "结果受模型、任务筛选和交接设置限制。",
       "sources": [
         {
           "title": "原文",
-          "url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on"
+          "url": "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live"
         }
       ]
     },
     {
-      "item_id": "private-20261227",
+      "item_id": "privacy-20261230",
       "type": "practice",
-      "title": "私有编程推理按工作站记录配置",
-      "published_at": "2026-12-25",
-      "canonical_url": "https://huggingface.co/blog/RightNowAI/private-coding-models-on-developer-workstations",
-      "summary": "作者建议固定模型版本、上下文和GPU卸载设置测量本地推理。",
-      "why_it_matters": "编辑判断：不同机器的缓存行为会影响首字延迟。",
-      "application": "记录冷启动和长上下文两组延迟。",
-      "evidence_note": "社区作者提供llama.cpp测量流程。",
-      "caveats": "商业作者指南，性能依赖硬件和输入。",
+      "title": "私有推理先核对数据经过哪些服务",
+      "published_at": "2026-12-29",
+      "canonical_url": "https://huggingface.co/blog/RightNowAI/run-ai-without-sending-data-outside-your-company",
+      "summary": "作者梳理托管API、日志保留和本地运行涉及的数据路径。",
+      "why_it_matters": "编辑判断：部署位置不能单独说明日志去向。",
+      "application": "检查编辑器扩展、网关与模型服务的日志配置。",
+      "evidence_note": "社区指南引用服务商公开条款。",
+      "caveats": "保留政策可能变动，需核对实际合同。",
       "sources": [
         {
           "title": "原文",
-          "url": "https://huggingface.co/blog/RightNowAI/private-coding-models-on-developer-workstations"
+          "url": "https://huggingface.co/blog/RightNowAI/run-ai-without-sending-data-outside-your-company"
         }
       ]
     },
     {
-      "item_id": "cvpr2025-sp3d",
+      "item_id": "robot-20261230",
+      "type": "research",
+      "title": "凌宇机器人数据集扩展任务覆盖",
+      "published_at": "2026-12-30",
+      "canonical_url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks",
+      "summary": "作者公布真实机器人数据集1.1版本，介绍47项任务及长时演示。",
+      "why_it_matters": "编辑判断：任务覆盖影响训练与评测的迁移判断。",
+      "application": "核查任务划分、相机配置和使用许可。",
+      "evidence_note": "数据集发布者说明版本内容。",
+      "caveats": "尚未独立验证跨机器人泛化。",
+      "sources": [
+        {
+          "title": "原文",
+          "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks"
+        }
+      ]
+    },
+    {
+      "item_id": "cvpr2025-bootplace",
       "type": "paper",
       "editorial_section": "deep_dive",
-      "paper_id": "CVPR2025:Zhao_SP3D",
+      "paper_id": "CVPR2025:Zhou_BOOTPLACE",
       "conference": "CVPR",
       "conference_year": 2025,
-      "analysis_date": "2026-12-27",
-      "title": "论文深读：SP3D用跨模态提示辅助稀疏标注检测",
-      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhao_SP3D_Boosting_Sparsely-Supervised_3D_Object_Detection_via_Accurate_Cross-Modal_Semantic_CVPR_2025_paper.pdf",
-      "summary": "将二维语义转移至点云，生成伪标签预训练三维检测器，再以少量准确标注微调。",
-      "why_it_matters": "编辑判断：稀疏标注场景可以利用图像语义补充点云监督。",
-      "application": "在目标点云上比较固定标注预算的检测精度。",
-      "technical_analysis": "CPST过滤边界不可靠语义，DCPG从种子点生成候选框，DS分数筛选伪标签，再分阶段训练。",
-      "evidence_note": "表8在KITTI验证集以IoU 0.7评估汽车3D AP，中等难度从23.75升至38.00，比较无模块和完整配置。",
-      "caveats": "图像语义投影依赖标定，伪标签误差可能传递。",
+      "analysis_date": "2026-12-30",
+      "title": "论文深读：BOOTPLACE用检测预测物体摆放位置",
+      "canonical_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhou_BOOTPLACE_Bootstrapped_Object_Placement_with_Detection_Transformers_CVPR_2025_paper.pdf",
+      "summary": "作者把图像合成中的物体摆放转为区域检测与对象关联问题。",
+      "why_it_matters": "编辑判断：多个候选位置便于图像编辑时保留选择空间。",
+      "application": "用带遮挡约束的场景测试候选位置。",
+      "technical_analysis": "从原图移除对象构造背景，用检测变换器预测候选框，再将目标对象与区域匹配；训练中加入多对象监督和数据增强。",
+      "evidence_note": "表3在Cityscapes比较消融，完整模型IOU@5为0.281，去掉位置编码为0.086。",
+      "caveats": "依赖修复背景的质量；自动IoU无法完整衡量视觉合理性。",
       "deep_dive": {
-        "authors": "Zhao等",
-        "question": "如何以少量三维标注训练检测器？",
+        "authors": "Zhou等",
+        "question": "如何在稀疏位置标注下学习合理的物体摆放？",
         "method": [
-          "从图像语义提取可靠点。",
-          "聚类生成候选框并按形状分数筛选。",
-          "预训练后使用稀疏真值微调。"
+          "移除场景中的对象构造背景，生成配对训练样本。",
+          "检测候选区域并编码位置和对象特征。",
+          "按对象与区域匹配选择摆放位置。"
         ],
         "experiments": [
-          "表8在KITTI验证集对比掩码收缩、DCPG和DS分数组合，完整配置中等难度AP为38.00。"
+          "第4.3节表3比较去除增强、位置编码和单对象监督等配置。",
+          "完整模型IOU@5为0.281，单对象监督为0.239；结果来自Cityscapes。"
         ],
-        "limitations": "依赖相机点云标定和伪标签质量。",
+        "limitations": "背景修复可能产生伪影，指标依赖参考框。",
         "reproduction": [
-          "准备许可允许的同步图像、点云与标定。",
-          "固定标注比例生成伪标签并训练CenterPoint。",
-          "在同一验证集比较消融和AP。"
+          "准备Cityscapes图像及对象掩码，核对使用许可。",
+          "按第3节生成对象移除背景并训练检测和关联模块。",
+          "按第4节比较候选框IoU及人工评估。"
         ]
       },
       "sources": [
         {
           "title": "CVPR论文",
-          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhao_SP3D_Boosting_Sparsely-Supervised_3D_Object_Detection_via_Accurate_Cross-Modal_Semantic_CVPR_2025_paper.pdf"
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhou_BOOTPLACE_Bootstrapped_Object_Placement_with_Detection_Transformers_CVPR_2025_paper.pdf"
+        }
+      ]
+    },
+    {
+      "item_id": "github-R_kgDOU4mSNw",
+      "type": "github",
+      "editorial_section": "github_radar",
+      "title": "herder集中查看多台机器的编码代理",
+      "canonical_url": "https://github.com/herder-sh/herder",
+      "summary": "项目提供跨机器查看和控制编码代理会话的终端及移动界面。",
+      "why_it_matters": "编辑判断：集中会话管理有助于追踪并行任务。",
+      "application": "先在隔离仓库验证会话权限与远程访问。",
+      "evidence_note": "GitHub API 和 README，许可证 Apache-2.0；新项目观察。",
+      "caveats": "未独立实测；缺少有效日增长基线。",
+      "github_metrics": {
+        "stars": 48,
+        "observed_at": "2026-12-30T14:52:30.099Z",
+        "stars_delta": null,
+        "previous_observed_at": null
+      },
+      "sources": [
+        {
+          "title": "仓库 README",
+          "url": "https://github.com/herder-sh/herder"
         }
       ]
     }
